@@ -1,0 +1,2282 @@
+Trivially needed symbols: Touch_Interpolate/117 Touch_GetCenterOfTouch/116 Touch_ReadChannel/115 Touch_Read/114 Touch_Init/113 Touch_Restart/112 Touch_Start/111 Touch_PeriodicProcess/110 pollcompleted/109 channelindex/108 measurements_max/107 measurements/106 interpolated/105 GPIO_MODE_WIREDANDDRIVEPULLUPFILTER/97 GPIO_MODE_WIREDANDDRIVEPULLUP/96 GPIO_MODE_WIREDANDDRIVEFILTER/95 GPIO_MODE_WIREDANDDRIVE/94 GPIO_MODE_WIREDANDPULLUPFILTER/93 GPIO_MODE_WIREDANDPULLUP/92 GPIO_MODE_WIREDANDFILTER/91 GPIO_MODE_WIREDAND/90 GPIO_MODE_WIREDORPULLDOWN/89 GPIO_MODE_WIREDOR/88 GPIO_MODE_PUSHPULLDRIVE/87 GPIO_MODE_PUSHPULL/86 GPIO_MODE_INPUTPULLFILTER/85 GPIO_MODE_INPUTPULL/84 GPIO_MODE_INPUT/83 GPIO_MODE_DISABLE/82 GPIOF/81 GPIOE/80 GPIOD/79 GPIOC/78 GPIOB/77 GPIOA/76
+
+
+Initial Symbol table:
+
+Touch_Interpolate/117 (Touch_Interpolate)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @025f3020
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_GetCenterOfTouch/116 
+Touch_GetCenterOfTouch/116 (Touch_GetCenterOfTouch)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b59dd20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Interpolate/117 
+  Calls: 
+Touch_ReadChannel/115 (Touch_ReadChannel)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b59db28
+  References: measurements/106 (read) measurements_max/107 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Touch_Read/114 (Touch_Read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b59d930
+  References: measurements/106 (read) measurements_max/107 (read) pollcompleted/109 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Touch_Init/113 (Touch_Init)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b59d738
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_Start/111 
+Touch_Restart/112 (Touch_Restart)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b59d540
+  References: channelindex/108 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Start/111 Touch_PeriodicProcess/110 
+  Calls: 
+Touch_Start/111 (Touch_Start)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b59d2a0
+  References: channelindex/108 (write) 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Init/113 
+  Calls: Touch_Restart/112 
+Touch_PeriodicProcess/110 (Touch_PeriodicProcess)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b59d0a8
+  References: channelindex/108 (read) measurements_max/107 (read) channelindex/108 (read) measurements_max/107 (write) channelindex/108 (read) channelindex/108 (write) measurements/106 (write) channelindex/108 (read) channelindex/108 (write) pollcompleted/109 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_Restart/112 
+pollcompleted/109 (pollcompleted)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b59af18
+  References: 
+  Referring: Touch_PeriodicProcess/110 (write) Touch_Read/114 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+channelindex/108 (channelindex)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdfca8
+  References: 
+  Referring: Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_Start/111 (write) Touch_Restart/112 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+measurements_max/107 (measurements_max)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdfc60
+  References: 
+  Referring: Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_Read/114 (read) Touch_ReadChannel/115 (read) 
+  Availability: not-ready
+  Varpool flags:
+measurements/106 (measurements)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdfc18
+  References: 
+  Referring: Touch_PeriodicProcess/110 (write) Touch_Read/114 (read) Touch_ReadChannel/115 (read) 
+  Availability: not-ready
+  Varpool flags:
+interpolated/105 (interpolated)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0acdfbd0
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+GPIO_WritePins/104 (GPIO_WritePins)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_ReadPins/103 (GPIO_ReadPins)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_TogglePins/102 (GPIO_TogglePins)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_SetAndClearPins/101 (GPIO_SetAndClearPins)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_ClearAndSetPins/100 (GPIO_ClearAndSetPins)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_SetPins/99 (GPIO_SetPins)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_ClearPins/98 (GPIO_ClearPins)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_MODE_WIREDANDDRIVEPULLUPFILTER/97 (GPIO_MODE_WIREDANDDRIVEPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdfb88
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEPULLUP/96 (GPIO_MODE_WIREDANDDRIVEPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdfaf8
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEFILTER/95 (GPIO_MODE_WIREDANDDRIVEFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdfab0
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVE/94 (GPIO_MODE_WIREDANDDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdfa68
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUPFILTER/93 (GPIO_MODE_WIREDANDPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdfa20
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUP/92 (GPIO_MODE_WIREDANDPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf9d8
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDFILTER/91 (GPIO_MODE_WIREDANDFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf990
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDAND/90 (GPIO_MODE_WIREDAND)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf948
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDORPULLDOWN/89 (GPIO_MODE_WIREDORPULLDOWN)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf900
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDOR/88 (GPIO_MODE_WIREDOR)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf8b8
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULLDRIVE/87 (GPIO_MODE_PUSHPULLDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf870
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULL/86 (GPIO_MODE_PUSHPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf828
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULLFILTER/85 (GPIO_MODE_INPUTPULLFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf7e0
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULL/84 (GPIO_MODE_INPUTPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf798
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUT/83 (GPIO_MODE_INPUT)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf750
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_DISABLE/82 (GPIO_MODE_DISABLE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf708
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOF/81 (GPIOF)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf6c0
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOE/80 (GPIOE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf678
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOD/79 (GPIOD)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf630
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOC/78 (GPIOC)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf5e8
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOB/77 (GPIOB)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf5a0
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOA/76 (GPIOA)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0acdf558
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+SystemCoreClockUpdate/75 (SystemCoreClockUpdate)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_CheckChar/74 (ITM_CheckChar)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/73 (ITM_ReceiveChar)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/72 (ITM_SendChar)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/71 (SysTick_Config)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/70 (SCB_GetFPUType)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/69 (ARM_MPU_Load)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/68 (ARM_MPU_OrderedMemcpy)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/67 (ARM_MPU_SetRegionEx)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/66 (ARM_MPU_SetRegion)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/65 (ARM_MPU_ClrRegion)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/64 (ARM_MPU_Disable)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/63 (ARM_MPU_Enable)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/62 (__NVIC_SystemReset)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/61 (__NVIC_GetVector)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/60 (__NVIC_SetVector)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/59 (NVIC_DecodePriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/58 (NVIC_EncodePriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/57 (__NVIC_GetPriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/56 (__NVIC_SetPriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/55 (__NVIC_GetActive)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/54 (__NVIC_ClearPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/53 (__NVIC_SetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/52 (__NVIC_GetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/51 (__NVIC_DisableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/50 (__NVIC_GetEnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/49 (__NVIC_EnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/48 (__NVIC_GetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/47 (__NVIC_SetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/46 (__set_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/45 (__get_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/44 (__set_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/43 (__get_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/42 (__set_BASEPRI_MAX)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/41 (__set_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/40 (__get_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/39 (__disable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/38 (__enable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/37 (__set_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/36 (__get_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/35 (__set_MSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/34 (__get_MSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/33 (__set_PSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/32 (__get_PSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/31 (__get_xPSR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/30 (__get_APSR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/29 (__get_IPSR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/28 (__set_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/27 (__get_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/26 (__disable_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_irq/25 (__enable_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRT/24 (__STRT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/23 (__STRHT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/22 (__STRBT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/21 (__LDRT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/20 (__LDRHT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/19 (__LDRBT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/18 (__RRX)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/17 (__CLREX)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/16 (__STREXW)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/15 (__STREXH)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/14 (__STREXB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/13 (__LDREXW)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/12 (__LDREXH)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/11 (__LDREXB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/10 (__CLZ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/9 (__RBIT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/8 (__ROR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/7 (__REVSH)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/6 (__REV16)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/5 (__REV)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/4 (__DMB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/3 (__DSB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/2 (__ISB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__cmsis_start/1 (__cmsis_start)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: GPIO_WritePins/104 GPIO_ReadPins/103 GPIO_TogglePins/102 GPIO_SetAndClearPins/101 GPIO_ClearAndSetPins/100 GPIO_SetPins/99 GPIO_ClearPins/98 SystemCoreClockUpdate/75 ITM_CheckChar/74 ITM_ReceiveChar/73 ITM_SendChar/72 SysTick_Config/71 SCB_GetFPUType/70 ARM_MPU_Load/69 ARM_MPU_OrderedMemcpy/68 ARM_MPU_SetRegionEx/67 ARM_MPU_SetRegion/66 ARM_MPU_ClrRegion/65 ARM_MPU_Disable/64 ARM_MPU_Enable/63 __NVIC_SystemReset/62 __NVIC_GetVector/61 __NVIC_SetVector/60 NVIC_DecodePriority/59 NVIC_EncodePriority/58 __NVIC_GetPriority/57 __NVIC_SetPriority/56 __NVIC_GetActive/55 __NVIC_ClearPendingIRQ/54 __NVIC_SetPendingIRQ/53 __NVIC_GetPendingIRQ/52 __NVIC_DisableIRQ/51 __NVIC_GetEnableIRQ/50 __NVIC_EnableIRQ/49 __NVIC_GetPriorityGrouping/48 __NVIC_SetPriorityGrouping/47 __set_FPSCR/46 __get_FPSCR/45 __set_FAULTMASK/44 __get_FAULTMASK/43 __set_BASEPRI_MAX/42 __set_BASEPRI/41 __get_BASEPRI/40 __disable_fault_irq/39 __enable_fault_irq/38 __set_PRIMASK/37 __get_PRIMASK/36 __set_MSP/35 __get_MSP/34 __set_PSP/33 __get_PSP/32 __get_xPSR/31 __get_APSR/30 __get_IPSR/29 __set_CONTROL/28 __get_CONTROL/27 __disable_irq/26 __enable_irq/25 __STRT/24 __STRHT/23 __STRBT/22 __LDRT/21 __LDRHT/20 __LDRBT/19 __RRX/18 __CLREX/17 __STREXW/16 __STREXH/15 __STREXB/14 __LDREXW/13 __LDREXH/12 __LDREXB/11 __CLZ/10 __RBIT/9 __ROR/8 __REVSH/7 __REV16/6 __REV/5 __DMB/4 __DSB/3 __ISB/2 __cmsis_start/1
+
+Reclaimed Symbol table:
+
+Touch_Interpolate/117 (Touch_Interpolate)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_GetCenterOfTouch/116 
+Touch_GetCenterOfTouch/116 (Touch_GetCenterOfTouch)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Interpolate/117 
+  Calls: 
+Touch_ReadChannel/115 (Touch_ReadChannel)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: measurements/106 (read) measurements_max/107 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Touch_Read/114 (Touch_Read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: measurements/106 (read) measurements_max/107 (read) pollcompleted/109 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Touch_Init/113 (Touch_Init)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_Start/111 
+Touch_Restart/112 (Touch_Restart)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: channelindex/108 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Start/111 Touch_PeriodicProcess/110 
+  Calls: 
+Touch_Start/111 (Touch_Start)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: channelindex/108 (write) 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Init/113 
+  Calls: Touch_Restart/112 
+Touch_PeriodicProcess/110 (Touch_PeriodicProcess)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: channelindex/108 (read) measurements_max/107 (read) channelindex/108 (read) measurements_max/107 (write) channelindex/108 (read) channelindex/108 (write) measurements/106 (write) channelindex/108 (read) channelindex/108 (write) pollcompleted/109 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_Restart/112 
+pollcompleted/109 (pollcompleted)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (write) Touch_Read/114 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+channelindex/108 (channelindex)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_Start/111 (write) Touch_Restart/112 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+measurements_max/107 (measurements_max)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_Read/114 (read) Touch_ReadChannel/115 (read) 
+  Availability: not-ready
+  Varpool flags:
+measurements/106 (measurements)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (write) Touch_Read/114 (read) Touch_ReadChannel/115 (read) 
+  Availability: not-ready
+  Varpool flags:
+interpolated/105 (interpolated)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+GPIO_MODE_WIREDANDDRIVEPULLUPFILTER/97 (GPIO_MODE_WIREDANDDRIVEPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEPULLUP/96 (GPIO_MODE_WIREDANDDRIVEPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEFILTER/95 (GPIO_MODE_WIREDANDDRIVEFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVE/94 (GPIO_MODE_WIREDANDDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUPFILTER/93 (GPIO_MODE_WIREDANDPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUP/92 (GPIO_MODE_WIREDANDPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDFILTER/91 (GPIO_MODE_WIREDANDFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDAND/90 (GPIO_MODE_WIREDAND)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDORPULLDOWN/89 (GPIO_MODE_WIREDORPULLDOWN)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDOR/88 (GPIO_MODE_WIREDOR)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULLDRIVE/87 (GPIO_MODE_PUSHPULLDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULL/86 (GPIO_MODE_PUSHPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULLFILTER/85 (GPIO_MODE_INPUTPULLFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULL/84 (GPIO_MODE_INPUTPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUT/83 (GPIO_MODE_INPUT)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_DISABLE/82 (GPIO_MODE_DISABLE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOF/81 (GPIOF)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOE/80 (GPIOE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOD/79 (GPIOD)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOC/78 (GPIOC)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOB/77 (GPIOB)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOA/76 (GPIOA)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+
+
+Initial Symbol table:
+
+Touch_Interpolate/117 (Touch_Interpolate)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_GetCenterOfTouch/116 
+Touch_GetCenterOfTouch/116 (Touch_GetCenterOfTouch)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Interpolate/117 
+  Calls: 
+Touch_ReadChannel/115 (Touch_ReadChannel)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: measurements/106 (read) measurements_max/107 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Touch_Read/114 (Touch_Read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: measurements/106 (read) measurements_max/107 (read) pollcompleted/109 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Touch_Init/113 (Touch_Init)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_Start/111 
+Touch_Restart/112 (Touch_Restart)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: channelindex/108 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Start/111 Touch_PeriodicProcess/110 
+  Calls: 
+Touch_Start/111 (Touch_Start)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: channelindex/108 (write) 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Init/113 
+  Calls: Touch_Restart/112 
+Touch_PeriodicProcess/110 (Touch_PeriodicProcess)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: channelindex/108 (read) measurements_max/107 (read) channelindex/108 (read) measurements_max/107 (write) channelindex/108 (read) channelindex/108 (write) measurements/106 (write) channelindex/108 (read) channelindex/108 (write) pollcompleted/109 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_Restart/112 
+pollcompleted/109 (pollcompleted)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (write) Touch_Read/114 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+channelindex/108 (channelindex)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_Start/111 (write) Touch_Restart/112 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+measurements_max/107 (measurements_max)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_Read/114 (read) Touch_ReadChannel/115 (read) 
+  Availability: not-ready
+  Varpool flags:
+measurements/106 (measurements)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (write) Touch_Read/114 (read) Touch_ReadChannel/115 (read) 
+  Availability: not-ready
+  Varpool flags:
+interpolated/105 (interpolated)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+GPIO_MODE_WIREDANDDRIVEPULLUPFILTER/97 (GPIO_MODE_WIREDANDDRIVEPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEPULLUP/96 (GPIO_MODE_WIREDANDDRIVEPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEFILTER/95 (GPIO_MODE_WIREDANDDRIVEFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVE/94 (GPIO_MODE_WIREDANDDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUPFILTER/93 (GPIO_MODE_WIREDANDPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUP/92 (GPIO_MODE_WIREDANDPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDFILTER/91 (GPIO_MODE_WIREDANDFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDAND/90 (GPIO_MODE_WIREDAND)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDORPULLDOWN/89 (GPIO_MODE_WIREDORPULLDOWN)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDOR/88 (GPIO_MODE_WIREDOR)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULLDRIVE/87 (GPIO_MODE_PUSHPULLDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULL/86 (GPIO_MODE_PUSHPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULLFILTER/85 (GPIO_MODE_INPUTPULLFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULL/84 (GPIO_MODE_INPUTPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUT/83 (GPIO_MODE_INPUT)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_DISABLE/82 (GPIO_MODE_DISABLE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOF/81 (GPIOF)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOE/80 (GPIOE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOD/79 (GPIOD)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOC/78 (GPIOC)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOB/77 (GPIOB)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOA/76 (GPIOA)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+Touch_Interpolate/117 (Touch_Interpolate)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_GetCenterOfTouch/116 
+Touch_GetCenterOfTouch/116 (Touch_GetCenterOfTouch)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Interpolate/117 
+  Calls: 
+Touch_ReadChannel/115 (Touch_ReadChannel)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: measurements/106 (read) measurements_max/107 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Touch_Read/114 (Touch_Read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: measurements/106 (read) measurements_max/107 (read) pollcompleted/109 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+Touch_Init/113 (Touch_Init)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_Start/111 
+Touch_Restart/112 (Touch_Restart)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: channelindex/108 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Start/111 Touch_PeriodicProcess/110 
+  Calls: 
+Touch_Start/111 (Touch_Start)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: channelindex/108 (write) 
+  Referring: 
+  Function flags: body
+  Called by: Touch_Init/113 
+  Calls: Touch_Restart/112 
+Touch_PeriodicProcess/110 (Touch_PeriodicProcess)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: channelindex/108 (read) measurements_max/107 (read) channelindex/108 (read) measurements_max/107 (write) channelindex/108 (read) channelindex/108 (write) measurements/106 (write) channelindex/108 (read) channelindex/108 (write) pollcompleted/109 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_Restart/112 
+pollcompleted/109 (pollcompleted)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (write) Touch_Read/114 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+channelindex/108 (channelindex)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_Start/111 (write) Touch_Restart/112 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+measurements_max/107 (measurements_max)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_Read/114 (read) Touch_ReadChannel/115 (read) 
+  Availability: not-ready
+  Varpool flags:
+measurements/106 (measurements)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Touch_PeriodicProcess/110 (write) Touch_Read/114 (read) Touch_ReadChannel/115 (read) 
+  Availability: not-ready
+  Varpool flags:
+interpolated/105 (interpolated)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+GPIO_MODE_WIREDANDDRIVEPULLUPFILTER/97 (GPIO_MODE_WIREDANDDRIVEPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEPULLUP/96 (GPIO_MODE_WIREDANDDRIVEPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEFILTER/95 (GPIO_MODE_WIREDANDDRIVEFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVE/94 (GPIO_MODE_WIREDANDDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUPFILTER/93 (GPIO_MODE_WIREDANDPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUP/92 (GPIO_MODE_WIREDANDPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDFILTER/91 (GPIO_MODE_WIREDANDFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDAND/90 (GPIO_MODE_WIREDAND)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDORPULLDOWN/89 (GPIO_MODE_WIREDORPULLDOWN)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDOR/88 (GPIO_MODE_WIREDOR)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULLDRIVE/87 (GPIO_MODE_PUSHPULLDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULL/86 (GPIO_MODE_PUSHPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULLFILTER/85 (GPIO_MODE_INPUTPULLFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULL/84 (GPIO_MODE_INPUTPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUT/83 (GPIO_MODE_INPUT)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_DISABLE/82 (GPIO_MODE_DISABLE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOF/81 (GPIOF)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOE/80 (GPIOE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOD/79 (GPIOD)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOC/78 (GPIOC)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOB/77 (GPIOB)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+GPIOA/76 (GPIOA)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+Touch_Interpolate/117 (Touch_Interpolate)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: Touch_GetCenterOfTouch/116 
+Touch_GetCenterOfTouch/116 (Touch_GetCenterOfTouch)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: Touch_Interpolate/117 
+  Calls: 
+Touch_ReadChannel/115 (Touch_ReadChannel)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: measurements/106 (read) measurements_max/107 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+Touch_Read/114 (Touch_Read)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: measurements/106 (read) measurements_max/107 (read) pollcompleted/109 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+Touch_Init/113 (Touch_Init)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: Touch_Start/111 
+Touch_Restart/112 (Touch_Restart)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: channelindex/108 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: Touch_Start/111 Touch_PeriodicProcess/110 
+  Calls: 
+Touch_Start/111 (Touch_Start)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: channelindex/108 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: Touch_Init/113 
+  Calls: Touch_Restart/112 
+Touch_PeriodicProcess/110 (Touch_PeriodicProcess)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: channelindex/108 (read) measurements_max/107 (read) channelindex/108 (read) measurements_max/107 (write) channelindex/108 (read) channelindex/108 (write) measurements/106 (write) channelindex/108 (read) channelindex/108 (write) pollcompleted/109 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: Touch_Restart/112 
+pollcompleted/109 (pollcompleted)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Touch_PeriodicProcess/110 (write) Touch_Read/114 (write) 
+  Availability: available
+  Varpool flags: initialized
+channelindex/108 (channelindex)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Touch_Restart/112 (read) Touch_PeriodicProcess/110 (write) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (read) Touch_PeriodicProcess/110 (write) Touch_PeriodicProcess/110 (read) Touch_Start/111 (write) 
+  Availability: available
+  Varpool flags: initialized
+measurements_max/107 (measurements_max)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Touch_Read/114 (read) Touch_PeriodicProcess/110 (write) Touch_PeriodicProcess/110 (read) Touch_ReadChannel/115 (read) 
+  Availability: available
+  Varpool flags:
+measurements/106 (measurements)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Touch_PeriodicProcess/110 (write) Touch_Read/114 (read) Touch_ReadChannel/115 (read) 
+  Availability: available
+  Varpool flags:
+interpolated/105 (interpolated)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+GPIO_MODE_WIREDANDDRIVEPULLUPFILTER/97 (GPIO_MODE_WIREDANDDRIVEPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEPULLUP/96 (GPIO_MODE_WIREDANDDRIVEPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEFILTER/95 (GPIO_MODE_WIREDANDDRIVEFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVE/94 (GPIO_MODE_WIREDANDDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUPFILTER/93 (GPIO_MODE_WIREDANDPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUP/92 (GPIO_MODE_WIREDANDPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDFILTER/91 (GPIO_MODE_WIREDANDFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDAND/90 (GPIO_MODE_WIREDAND)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDORPULLDOWN/89 (GPIO_MODE_WIREDORPULLDOWN)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDOR/88 (GPIO_MODE_WIREDOR)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULLDRIVE/87 (GPIO_MODE_PUSHPULLDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULL/86 (GPIO_MODE_PUSHPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULLFILTER/85 (GPIO_MODE_INPUTPULLFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULL/84 (GPIO_MODE_INPUTPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUT/83 (GPIO_MODE_INPUT)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_DISABLE/82 (GPIO_MODE_DISABLE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOF/81 (GPIOF)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOE/80 (GPIOE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOD/79 (GPIOD)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOC/78 (GPIOC)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOB/77 (GPIOB)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOA/76 (GPIOA)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+Trivially needed variables: pollcompleted/109 channelindex/108 measurements_max/107 measurements/106 interpolated/105 GPIO_MODE_WIREDANDDRIVEPULLUPFILTER/97 GPIO_MODE_WIREDANDDRIVEPULLUP/96 GPIO_MODE_WIREDANDDRIVEFILTER/95 GPIO_MODE_WIREDANDDRIVE/94 GPIO_MODE_WIREDANDPULLUPFILTER/93 GPIO_MODE_WIREDANDPULLUP/92 GPIO_MODE_WIREDANDFILTER/91 GPIO_MODE_WIREDAND/90 GPIO_MODE_WIREDORPULLDOWN/89 GPIO_MODE_WIREDOR/88 GPIO_MODE_PUSHPULLDRIVE/87 GPIO_MODE_PUSHPULL/86 GPIO_MODE_INPUTPULLFILTER/85 GPIO_MODE_INPUTPULL/84 GPIO_MODE_INPUT/83 GPIO_MODE_DISABLE/82 GPIOF/81 GPIOE/80 GPIOD/79 GPIOC/78 GPIOB/77 GPIOA/76
+Removing variables:
+
+Final Symbol table:
+
+Touch_Interpolate/117 (Touch_Interpolate)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.Touch_Interpolate (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Touch_GetCenterOfTouch/116 (Touch_GetCenterOfTouch)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.Touch_GetCenterOfTouch (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Touch_ReadChannel/115 (Touch_ReadChannel)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.Touch_ReadChannel (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Touch_Read/114 (Touch_Read)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.Touch_Read (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Touch_Init/113 (Touch_Init)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.Touch_Init (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Touch_Restart/112 (Touch_Restart)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.Touch_Restart (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Touch_Start/111 (Touch_Start)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.Touch_Start (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Touch_PeriodicProcess/110 (Touch_PeriodicProcess)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.Touch_PeriodicProcess (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+pollcompleted/109 (pollcompleted)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.pollcompleted (implicit_section)
+  Aux: @00000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+channelindex/108 (channelindex)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.channelindex (implicit_section)
+  Aux: @0acdfca8
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+measurements_max/107 (measurements_max)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.measurements_max (implicit_section)
+  Aux: @0acdfc60
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+measurements/106 (measurements)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.measurements (implicit_section)
+  Aux: @0acdfc18
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+interpolated/105 (interpolated)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.data.interpolated (implicit_section)
+  Aux: @0acdfbd0
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+GPIO_MODE_WIREDANDDRIVEPULLUPFILTER/97 (GPIO_MODE_WIREDANDDRIVEPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_WIREDANDDRIVEPULLUPFILTER (implicit_section)
+  Aux: @0acdfb88
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEPULLUP/96 (GPIO_MODE_WIREDANDDRIVEPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_WIREDANDDRIVEPULLUP (implicit_section)
+  Aux: @0acdfaf8
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVEFILTER/95 (GPIO_MODE_WIREDANDDRIVEFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_WIREDANDDRIVEFILTER (implicit_section)
+  Aux: @0acdfab0
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDDRIVE/94 (GPIO_MODE_WIREDANDDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_WIREDANDDRIVE (implicit_section)
+  Aux: @0acdfa68
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUPFILTER/93 (GPIO_MODE_WIREDANDPULLUPFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_WIREDANDPULLUPFILTER (implicit_section)
+  Aux: @0acdfa20
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDPULLUP/92 (GPIO_MODE_WIREDANDPULLUP)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_WIREDANDPULLUP (implicit_section)
+  Aux: @0acdf9d8
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDANDFILTER/91 (GPIO_MODE_WIREDANDFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_WIREDANDFILTER (implicit_section)
+  Aux: @0acdf990
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDAND/90 (GPIO_MODE_WIREDAND)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_WIREDAND (implicit_section)
+  Aux: @0acdf948
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDORPULLDOWN/89 (GPIO_MODE_WIREDORPULLDOWN)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_WIREDORPULLDOWN (implicit_section)
+  Aux: @0acdf900
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_WIREDOR/88 (GPIO_MODE_WIREDOR)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_WIREDOR (implicit_section)
+  Aux: @0acdf8b8
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULLDRIVE/87 (GPIO_MODE_PUSHPULLDRIVE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_PUSHPULLDRIVE (implicit_section)
+  Aux: @0acdf870
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_PUSHPULL/86 (GPIO_MODE_PUSHPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_PUSHPULL (implicit_section)
+  Aux: @0acdf828
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULLFILTER/85 (GPIO_MODE_INPUTPULLFILTER)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_INPUTPULLFILTER (implicit_section)
+  Aux: @0acdf7e0
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUTPULL/84 (GPIO_MODE_INPUTPULL)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_INPUTPULL (implicit_section)
+  Aux: @0acdf798
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_INPUT/83 (GPIO_MODE_INPUT)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_INPUT (implicit_section)
+  Aux: @0acdf750
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIO_MODE_DISABLE/82 (GPIO_MODE_DISABLE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIO_MODE_DISABLE (implicit_section)
+  Aux: @0acdf708
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOF/81 (GPIOF)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIOF (implicit_section)
+  Aux: @0acdf6c0
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOE/80 (GPIOE)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIOE (implicit_section)
+  Aux: @0acdf678
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOD/79 (GPIOD)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIOD (implicit_section)
+  Aux: @0acdf630
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOC/78 (GPIOC)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIOC (implicit_section)
+  Aux: @0acdf5e8
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOB/77 (GPIOB)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIOB (implicit_section)
+  Aux: @0acdf5a0
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+GPIOA/76 (GPIOA)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.GPIOA (implicit_section)
+  Aux: @0acdf558
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known

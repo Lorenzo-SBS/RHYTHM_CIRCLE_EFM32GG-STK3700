@@ -1,0 +1,3216 @@
+Trivially needed symbols: main/106 Menu_Draw/105 menu/104 Action_Next/103 Action_Pause/102 Action_Play/101 Rhythm_Update/100 Rhythm_Stop/99 Rhythm_Start/98 Leds_Show/97 pulse_end/96 next_step/95 pulse_on/94 step/93 playing/92 rhythms/91 Slider_Poll/90 Speed_Set/89 Speed_Draw/88 step_ms/87 speed_level/86 Title/85 track/84 Buttons_Read/83 Buttons_Init/82 Delay/81 SysTick_Handler/80 ticks/79
+Trivially needed symbols: stable/114 last/113 touchcounter/107
+
+
+Initial Symbol table:
+
+Audio_Init/128 (Audio_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+Touch_Init/127 (Touch_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_ClearAll/126 (LCD_ClearAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_SetAll/125 (LCD_SetAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_Init/124 (LCD_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+SystemCoreClock/123 (SystemCoreClock)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: main/106 (read) 
+  Availability: not-ready
+  Varpool flags:
+ClockSetCoreClock/122 (ClockSetCoreClock)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LED_Init/121 (LED_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_WriteNumericDisplay/120 (LCD_WriteNumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Menu_Draw/105 
+  Calls: 
+snprintf/119 (snprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Menu_Draw/105 
+  Calls: 
+puts/118 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 Action_Pause/102 
+  Calls: 
+Audio_PlaySecondary/117 (Audio_PlaySecondary)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Rhythm_Update/100 
+  Calls: 
+Audio_PlayMain/116 (Audio_PlayMain)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 Rhythm_Update/100 
+  Calls: 
+Audio_Stop/115 (Audio_Stop)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Rhythm_Stop/99 Rhythm_Start/98 
+  Calls: 
+stable/114 (stable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8f630
+  References: 
+  Referring: Slider_Poll/90 (write) Slider_Poll/90 (read) Slider_Poll/90 (read) Slider_Poll/90 (write) Slider_Poll/90 (write) Slider_Poll/90 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+last/113 (last)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8fcf0
+  References: 
+  Referring: Slider_Poll/90 (write) Slider_Poll/90 (read) Slider_Poll/90 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+Touch_Read/112 (Touch_Read)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Slider_Poll/90 
+  Calls: 
+printf/111 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Action_Next/103 Rhythm_Start/98 Speed_Set/89 
+  Calls: 
+LCD_WriteSpecial/110 (LCD_WriteSpecial)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Speed_Draw/88 
+  Calls: 
+LCD_WriteAlphanumericDisplay/109 (LCD_WriteAlphanumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Title/85 
+  Calls: 
+Touch_PeriodicProcess/108 (Touch_PeriodicProcess)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SysTick_Handler/80 
+  Calls: 
+touchcounter/107 (touchcounter)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5c4bd0
+  References: 
+  Referring: SysTick_Handler/80 (read) SysTick_Handler/80 (read) SysTick_Handler/80 (write) SysTick_Handler/80 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+main/106 (main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @025f3020
+  References: SystemCoreClock/123 (read) speed_level/86 (read) ticks/79 (read) ticks/79 (read) menu/104 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Menu_Draw/105 Buttons_Read/83 Slider_Poll/90 Rhythm_Update/100 Delay/81 Audio_PlayMain/116 Speed_Set/89 Menu_Draw/105 Title/85 __enable_irq/28 Audio_Init/128 Buttons_Init/82 Touch_Init/127 Delay/81 LCD_ClearAll/126 Delay/81 LCD_SetAll/125 LCD_Init/124 SysTick_Config/74 puts/118 ClockSetCoreClock/122 Leds_Show/97 LED_Init/121 
+   Indirect callnum speculative call targets: 0
+Menu_Draw/105 (Menu_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5d7a80
+  References: menu/104 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 main/106 
+  Calls: LCD_WriteNumericDisplay/120 snprintf/119 
+menu/104 (menu)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5d7738
+  References: Action_Play/101 (addr) Action_Pause/102 (addr) Action_Next/103 (addr) 
+  Referring: Menu_Draw/105 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+Action_Next/103 (Action_Next)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  Aux: @0ac8f828
+  References: track/84 (read) track/84 (write) track/84 (read) playing/92 (read) 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: Rhythm_Start/98 printf/111 Title/85 
+Action_Pause/102 (Action_Pause)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  Aux: @0b5d7540
+  References: 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: puts/118 Rhythm_Stop/99 
+Action_Play/101 (Action_Play)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  Aux: @0b5d7348
+  References: 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: Rhythm_Start/98 
+Rhythm_Update/100 (Rhythm_Update)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5d7150
+  References: ticks/79 (read) step_ms/87 (read) playing/92 (read) pulse_on/94 (read) pulse_end/96 (read) pulse_on/94 (write) next_step/95 (read) track/84 (read) rhythms/91 (read) step/93 (read) step_ms/87 (read) pulse_on/94 (write) pulse_end/96 (write) step_ms/87 (read) pulse_on/94 (write) pulse_end/96 (write) pulse_on/94 (write) next_step/95 (read) step_ms/87 (read) next_step/95 (write) step/93 (read) step/93 (write) step/93 (read) step/93 (write) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: Leds_Show/97 Audio_PlaySecondary/117 Leds_Show/97 Audio_PlayMain/116 Leds_Show/97 Leds_Show/97 
+Rhythm_Stop/99 (Rhythm_Stop)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5caf18
+  References: playing/92 (write) pulse_on/94 (write) 
+  Referring: 
+  Function flags: body
+  Called by: Action_Pause/102 
+  Calls: Audio_Stop/115 Leds_Show/97 
+Rhythm_Start/98 (Rhythm_Start)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5cad20
+  References: playing/92 (write) step/93 (write) pulse_on/94 (write) ticks/79 (read) next_step/95 (write) track/84 (read) rhythms/91 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Action_Next/103 Action_Play/101 
+  Calls: printf/111 Leds_Show/97 Audio_Stop/115 
+Leds_Show/97 (Leds_Show)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5cab28
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Stop/99 Rhythm_Start/98 
+  Calls: 
+pulse_end/96 (pulse_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5ca930
+  References: 
+  Referring: Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+next_step/95 (next_step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8f798
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+pulse_on/94 (pulse_on)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8f750
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Stop/99 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (write) Rhythm_Update/100 (write) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+step/93 (step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8f708
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+playing/92 (playing)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8f6c0
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Stop/99 (write) Rhythm_Update/100 (read) Action_Next/103 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+rhythms/91 (rhythms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8f678
+  References: 
+  Referring: Rhythm_Start/98 (read) Rhythm_Update/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+Slider_Poll/90 (Slider_Poll)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8f630
+  References: last/113 (write) stable/114 (write) last/113 (read) stable/114 (read) stable/114 (read) stable/114 (write) last/113 (write) stable/114 (write) stable/114 (read) speed_level/86 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: Speed_Set/89 Touch_Read/112 
+Speed_Set/89 (Speed_Set)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5ca738
+  References: speed_level/86 (write) step_ms/87 (write) step_ms/87 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Slider_Poll/90 
+  Calls: printf/111 Speed_Draw/88 
+Speed_Draw/88 (Speed_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5ca540
+  References: speed_level/86 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Speed_Set/89 
+  Calls: LCD_WriteSpecial/110 
+step_ms/87 (step_ms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5ca348
+  References: 
+  Referring: Speed_Set/89 (write) Speed_Set/89 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+speed_level/86 (speed_level)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8f5e8
+  References: 
+  Referring: Speed_Draw/88 (read) Speed_Set/89 (write) Slider_Poll/90 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+Title/85 (Title)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8f5a0
+  References: track/84 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Action_Next/103 
+  Calls: LCD_WriteAlphanumericDisplay/109 
+track/84 (track)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5ca150
+  References: 
+  Referring: Title/85 (read) Rhythm_Start/98 (read) Rhythm_Update/100 (read) Action_Next/103 (read) Action_Next/103 (write) Action_Next/103 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+Buttons_Read/83 (Buttons_Read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0ac8f558
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+Buttons_Init/82 (Buttons_Init)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5c4888
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+Delay/81 (Delay)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b5c4dc8
+  References: ticks/79 (read) ticks/79 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 main/106 main/106 
+  Calls: 
+SysTick_Handler/80 (SysTick_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b5c4bd0
+  References: ticks/79 (read) ticks/79 (write) touchcounter/107 (read) touchcounter/107 (read) touchcounter/107 (write) touchcounter/107 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_PeriodicProcess/108 
+ticks/79 (ticks)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5c49d8
+  References: 
+  Referring: SysTick_Handler/80 (read) SysTick_Handler/80 (write) Delay/81 (read) Delay/81 (read) Rhythm_Start/98 (read) Rhythm_Update/100 (read) main/106 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+SystemCoreClockUpdate/78 (SystemCoreClockUpdate)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_CheckChar/77 (ITM_CheckChar)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/76 (ITM_ReceiveChar)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/75 (ITM_SendChar)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/74 (SysTick_Config)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0b003930
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: __NVIC_SetPriority/59 
+SCB_GetFPUType/73 (SCB_GetFPUType)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/72 (ARM_MPU_Load)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/71 (ARM_MPU_OrderedMemcpy)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/70 (ARM_MPU_SetRegionEx)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/69 (ARM_MPU_SetRegion)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/68 (ARM_MPU_ClrRegion)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/67 (ARM_MPU_Disable)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/66 (ARM_MPU_Enable)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/65 (__NVIC_SystemReset)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/64 (__NVIC_GetVector)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/63 (__NVIC_SetVector)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/62 (NVIC_DecodePriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/61 (NVIC_EncodePriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/60 (__NVIC_GetPriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/59 (__NVIC_SetPriority)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0b003930
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: SysTick_Config/74 
+  Calls: 
+__NVIC_GetActive/58 (__NVIC_GetActive)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/57 (__NVIC_ClearPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/56 (__NVIC_SetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/55 (__NVIC_GetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/54 (__NVIC_DisableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/53 (__NVIC_GetEnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/52 (__NVIC_EnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/51 (__NVIC_GetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/50 (__NVIC_SetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/49 (__set_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/48 (__get_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/47 (__set_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/46 (__get_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/45 (__set_BASEPRI_MAX)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/44 (__set_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/43 (__get_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/42 (__disable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/41 (__enable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/40 (__set_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/39 (__get_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/38 (__set_MSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/37 (__get_MSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/36 (__set_PSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/35 (__get_PSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/34 (__get_xPSR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/33 (__get_APSR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/32 (__get_IPSR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/31 (__set_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/30 (__get_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/29 (__disable_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_irq/28 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @025f3020
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+__STRT/27 (__STRT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/26 (__STRHT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/25 (__STRBT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/24 (__LDRT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/23 (__LDRHT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/22 (__LDRBT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/21 (__RRX)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/20 (__CLREX)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/19 (__STREXW)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/18 (__STREXH)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/17 (__STREXB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/16 (__LDREXW)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/15 (__LDREXH)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/14 (__LDREXB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/13 (__CLZ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/12 (__RBIT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/11 (__ROR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/10 (__REVSH)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/9 (__REV16)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/8 (__REV)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/7 (__DMB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/6 (__DSB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/5 (__ISB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__cmsis_start/4 (__cmsis_start)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_putchar_unlocked/3 (_putchar_unlocked)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+_getchar_unlocked/2 (_getchar_unlocked)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__sputc_r/1 (__sputc_r)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: SystemCoreClockUpdate/78 ITM_CheckChar/77 ITM_ReceiveChar/76 ITM_SendChar/75 SCB_GetFPUType/73 ARM_MPU_Load/72 ARM_MPU_OrderedMemcpy/71 ARM_MPU_SetRegionEx/70 ARM_MPU_SetRegion/69 ARM_MPU_ClrRegion/68 ARM_MPU_Disable/67 ARM_MPU_Enable/66 __NVIC_SystemReset/65 __NVIC_GetVector/64 __NVIC_SetVector/63 NVIC_DecodePriority/62 NVIC_EncodePriority/61 __NVIC_GetPriority/60 __NVIC_GetActive/58 __NVIC_ClearPendingIRQ/57 __NVIC_SetPendingIRQ/56 __NVIC_GetPendingIRQ/55 __NVIC_DisableIRQ/54 __NVIC_GetEnableIRQ/53 __NVIC_EnableIRQ/52 __NVIC_GetPriorityGrouping/51 __NVIC_SetPriorityGrouping/50 __set_FPSCR/49 __get_FPSCR/48 __set_FAULTMASK/47 __get_FAULTMASK/46 __set_BASEPRI_MAX/45 __set_BASEPRI/44 __get_BASEPRI/43 __disable_fault_irq/42 __enable_fault_irq/41 __set_PRIMASK/40 __get_PRIMASK/39 __set_MSP/38 __get_MSP/37 __set_PSP/36 __get_PSP/35 __get_xPSR/34 __get_APSR/33 __get_IPSR/32 __set_CONTROL/31 __get_CONTROL/30 __disable_irq/29 __STRT/27 __STRHT/26 __STRBT/25 __LDRT/24 __LDRHT/23 __LDRBT/22 __RRX/21 __CLREX/20 __STREXW/19 __STREXH/18 __STREXB/17 __LDREXW/16 __LDREXH/15 __LDREXB/14 __CLZ/13 __RBIT/12 __ROR/11 __REVSH/10 __REV16/9 __REV/8 __DMB/7 __DSB/6 __ISB/5 __cmsis_start/4 _putchar_unlocked/3 _getchar_unlocked/2 __sputc_r/1
+
+Reclaimed Symbol table:
+
+Audio_Init/128 (Audio_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+Touch_Init/127 (Touch_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_ClearAll/126 (LCD_ClearAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_SetAll/125 (LCD_SetAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_Init/124 (LCD_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+SystemCoreClock/123 (SystemCoreClock)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: main/106 (read) 
+  Availability: not-ready
+  Varpool flags:
+ClockSetCoreClock/122 (ClockSetCoreClock)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LED_Init/121 (LED_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_WriteNumericDisplay/120 (LCD_WriteNumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Menu_Draw/105 
+  Calls: 
+snprintf/119 (snprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Menu_Draw/105 
+  Calls: 
+puts/118 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 Action_Pause/102 
+  Calls: 
+Audio_PlaySecondary/117 (Audio_PlaySecondary)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Rhythm_Update/100 
+  Calls: 
+Audio_PlayMain/116 (Audio_PlayMain)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 Rhythm_Update/100 
+  Calls: 
+Audio_Stop/115 (Audio_Stop)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Rhythm_Stop/99 Rhythm_Start/98 
+  Calls: 
+stable/114 (stable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Slider_Poll/90 (write) Slider_Poll/90 (read) Slider_Poll/90 (read) Slider_Poll/90 (write) Slider_Poll/90 (write) Slider_Poll/90 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+last/113 (last)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Slider_Poll/90 (write) Slider_Poll/90 (read) Slider_Poll/90 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+Touch_Read/112 (Touch_Read)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Slider_Poll/90 
+  Calls: 
+printf/111 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Action_Next/103 Rhythm_Start/98 Speed_Set/89 
+  Calls: 
+LCD_WriteSpecial/110 (LCD_WriteSpecial)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Speed_Draw/88 
+  Calls: 
+LCD_WriteAlphanumericDisplay/109 (LCD_WriteAlphanumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Title/85 
+  Calls: 
+Touch_PeriodicProcess/108 (Touch_PeriodicProcess)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SysTick_Handler/80 
+  Calls: 
+touchcounter/107 (touchcounter)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: SysTick_Handler/80 (read) SysTick_Handler/80 (read) SysTick_Handler/80 (write) SysTick_Handler/80 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+main/106 (main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/123 (read) speed_level/86 (read) ticks/79 (read) ticks/79 (read) menu/104 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Menu_Draw/105 Buttons_Read/83 Slider_Poll/90 Rhythm_Update/100 Delay/81 Audio_PlayMain/116 Speed_Set/89 Menu_Draw/105 Title/85 __enable_irq/28 Audio_Init/128 Buttons_Init/82 Touch_Init/127 Delay/81 LCD_ClearAll/126 Delay/81 LCD_SetAll/125 LCD_Init/124 SysTick_Config/74 puts/118 ClockSetCoreClock/122 Leds_Show/97 LED_Init/121 
+   Indirect callnum speculative call targets: 0
+Menu_Draw/105 (Menu_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: menu/104 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 main/106 
+  Calls: LCD_WriteNumericDisplay/120 snprintf/119 
+menu/104 (menu)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: Action_Play/101 (addr) Action_Pause/102 (addr) Action_Next/103 (addr) 
+  Referring: Menu_Draw/105 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+Action_Next/103 (Action_Next)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  References: track/84 (read) track/84 (write) track/84 (read) playing/92 (read) 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: Rhythm_Start/98 printf/111 Title/85 
+Action_Pause/102 (Action_Pause)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: puts/118 Rhythm_Stop/99 
+Action_Play/101 (Action_Play)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: Rhythm_Start/98 
+Rhythm_Update/100 (Rhythm_Update)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: ticks/79 (read) step_ms/87 (read) playing/92 (read) pulse_on/94 (read) pulse_end/96 (read) pulse_on/94 (write) next_step/95 (read) track/84 (read) rhythms/91 (read) step/93 (read) step_ms/87 (read) pulse_on/94 (write) pulse_end/96 (write) step_ms/87 (read) pulse_on/94 (write) pulse_end/96 (write) pulse_on/94 (write) next_step/95 (read) step_ms/87 (read) next_step/95 (write) step/93 (read) step/93 (write) step/93 (read) step/93 (write) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: Leds_Show/97 Audio_PlaySecondary/117 Leds_Show/97 Audio_PlayMain/116 Leds_Show/97 Leds_Show/97 
+Rhythm_Stop/99 (Rhythm_Stop)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: playing/92 (write) pulse_on/94 (write) 
+  Referring: 
+  Function flags: body
+  Called by: Action_Pause/102 
+  Calls: Audio_Stop/115 Leds_Show/97 
+Rhythm_Start/98 (Rhythm_Start)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: playing/92 (write) step/93 (write) pulse_on/94 (write) ticks/79 (read) next_step/95 (write) track/84 (read) rhythms/91 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Action_Next/103 Action_Play/101 
+  Calls: printf/111 Leds_Show/97 Audio_Stop/115 
+Leds_Show/97 (Leds_Show)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Stop/99 Rhythm_Start/98 
+  Calls: 
+pulse_end/96 (pulse_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+next_step/95 (next_step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+pulse_on/94 (pulse_on)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Stop/99 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (write) Rhythm_Update/100 (write) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+step/93 (step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+playing/92 (playing)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Stop/99 (write) Rhythm_Update/100 (read) Action_Next/103 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+rhythms/91 (rhythms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (read) Rhythm_Update/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+Slider_Poll/90 (Slider_Poll)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: last/113 (write) stable/114 (write) last/113 (read) stable/114 (read) stable/114 (read) stable/114 (write) last/113 (write) stable/114 (write) stable/114 (read) speed_level/86 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: Speed_Set/89 Touch_Read/112 
+Speed_Set/89 (Speed_Set)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: speed_level/86 (write) step_ms/87 (write) step_ms/87 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Slider_Poll/90 
+  Calls: printf/111 Speed_Draw/88 
+Speed_Draw/88 (Speed_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: speed_level/86 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Speed_Set/89 
+  Calls: LCD_WriteSpecial/110 
+step_ms/87 (step_ms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Speed_Set/89 (write) Speed_Set/89 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+speed_level/86 (speed_level)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Speed_Draw/88 (read) Speed_Set/89 (write) Slider_Poll/90 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+Title/85 (Title)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: track/84 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Action_Next/103 
+  Calls: LCD_WriteAlphanumericDisplay/109 
+track/84 (track)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Title/85 (read) Rhythm_Start/98 (read) Rhythm_Update/100 (read) Action_Next/103 (read) Action_Next/103 (write) Action_Next/103 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+Buttons_Read/83 (Buttons_Read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+Buttons_Init/82 (Buttons_Init)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+Delay/81 (Delay)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ticks/79 (read) ticks/79 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 main/106 main/106 
+  Calls: 
+SysTick_Handler/80 (SysTick_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ticks/79 (read) ticks/79 (write) touchcounter/107 (read) touchcounter/107 (read) touchcounter/107 (write) touchcounter/107 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_PeriodicProcess/108 
+ticks/79 (ticks)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: SysTick_Handler/80 (read) SysTick_Handler/80 (write) Delay/81 (read) Delay/81 (read) Rhythm_Start/98 (read) Rhythm_Update/100 (read) main/106 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+SysTick_Config/74 (SysTick_Config)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: __NVIC_SetPriority/59 
+__NVIC_SetPriority/59 (__NVIC_SetPriority)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: SysTick_Config/74 
+  Calls: 
+__enable_irq/28 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+
+
+Initial Symbol table:
+
+Audio_Init/128 (Audio_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+Touch_Init/127 (Touch_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_ClearAll/126 (LCD_ClearAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_SetAll/125 (LCD_SetAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_Init/124 (LCD_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+SystemCoreClock/123 (SystemCoreClock)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: main/106 (read) 
+  Availability: not-ready
+  Varpool flags:
+ClockSetCoreClock/122 (ClockSetCoreClock)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LED_Init/121 (LED_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_WriteNumericDisplay/120 (LCD_WriteNumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Menu_Draw/105 
+  Calls: 
+snprintf/119 (snprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Menu_Draw/105 
+  Calls: 
+puts/118 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 Action_Pause/102 
+  Calls: 
+Audio_PlaySecondary/117 (Audio_PlaySecondary)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Rhythm_Update/100 
+  Calls: 
+Audio_PlayMain/116 (Audio_PlayMain)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 Rhythm_Update/100 
+  Calls: 
+Audio_Stop/115 (Audio_Stop)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Rhythm_Stop/99 Rhythm_Start/98 
+  Calls: 
+stable.0/114 (stable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Slider_Poll/90 (write) Slider_Poll/90 (read) Slider_Poll/90 (read) Slider_Poll/90 (write) Slider_Poll/90 (write) Slider_Poll/90 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+last.1/113 (last)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Slider_Poll/90 (write) Slider_Poll/90 (read) Slider_Poll/90 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+Touch_Read/112 (Touch_Read)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Slider_Poll/90 
+  Calls: 
+printf/111 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Action_Next/103 Rhythm_Start/98 Speed_Set/89 
+  Calls: 
+LCD_WriteSpecial/110 (LCD_WriteSpecial)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Speed_Draw/88 
+  Calls: 
+LCD_WriteAlphanumericDisplay/109 (LCD_WriteAlphanumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Title/85 
+  Calls: 
+Touch_PeriodicProcess/108 (Touch_PeriodicProcess)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SysTick_Handler/80 
+  Calls: 
+touchcounter.2/107 (touchcounter)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: SysTick_Handler/80 (read) SysTick_Handler/80 (read) SysTick_Handler/80 (write) SysTick_Handler/80 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+main/106 (main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/123 (read) speed_level/86 (read) ticks/79 (read) ticks/79 (read) menu/104 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Menu_Draw/105 Buttons_Read/83 Slider_Poll/90 Rhythm_Update/100 Delay/81 Audio_PlayMain/116 Speed_Set/89 Menu_Draw/105 Title/85 __enable_irq/28 Audio_Init/128 Buttons_Init/82 Touch_Init/127 Delay/81 LCD_ClearAll/126 Delay/81 LCD_SetAll/125 LCD_Init/124 SysTick_Config/74 puts/118 ClockSetCoreClock/122 Leds_Show/97 LED_Init/121 
+   Indirect callnum speculative call targets: 0
+Menu_Draw/105 (Menu_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: menu/104 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 main/106 
+  Calls: LCD_WriteNumericDisplay/120 snprintf/119 
+menu/104 (menu)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: Action_Play/101 (addr) Action_Pause/102 (addr) Action_Next/103 (addr) 
+  Referring: Menu_Draw/105 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+Action_Next/103 (Action_Next)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  References: track/84 (read) track/84 (write) track/84 (read) playing/92 (read) 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: Rhythm_Start/98 printf/111 Title/85 
+Action_Pause/102 (Action_Pause)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: puts/118 Rhythm_Stop/99 
+Action_Play/101 (Action_Play)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: Rhythm_Start/98 
+Rhythm_Update/100 (Rhythm_Update)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: ticks/79 (read) step_ms/87 (read) playing/92 (read) pulse_on/94 (read) pulse_end/96 (read) pulse_on/94 (write) next_step/95 (read) track/84 (read) rhythms/91 (read) step/93 (read) step_ms/87 (read) pulse_on/94 (write) pulse_end/96 (write) step_ms/87 (read) pulse_on/94 (write) pulse_end/96 (write) pulse_on/94 (write) next_step/95 (read) step_ms/87 (read) next_step/95 (write) step/93 (read) step/93 (write) step/93 (read) step/93 (write) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: Leds_Show/97 Audio_PlaySecondary/117 Leds_Show/97 Audio_PlayMain/116 Leds_Show/97 Leds_Show/97 
+Rhythm_Stop/99 (Rhythm_Stop)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: playing/92 (write) pulse_on/94 (write) 
+  Referring: 
+  Function flags: body
+  Called by: Action_Pause/102 
+  Calls: Audio_Stop/115 Leds_Show/97 
+Rhythm_Start/98 (Rhythm_Start)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: playing/92 (write) step/93 (write) pulse_on/94 (write) ticks/79 (read) next_step/95 (write) track/84 (read) rhythms/91 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Action_Next/103 Action_Play/101 
+  Calls: printf/111 Leds_Show/97 Audio_Stop/115 
+Leds_Show/97 (Leds_Show)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Stop/99 Rhythm_Start/98 
+  Calls: 
+pulse_end/96 (pulse_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+next_step/95 (next_step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+pulse_on/94 (pulse_on)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Stop/99 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (write) Rhythm_Update/100 (write) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+step/93 (step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+playing/92 (playing)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Stop/99 (write) Rhythm_Update/100 (read) Action_Next/103 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+rhythms/91 (rhythms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (read) Rhythm_Update/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+Slider_Poll/90 (Slider_Poll)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: last.1/113 (write) stable.0/114 (write) last.1/113 (read) stable.0/114 (read) stable.0/114 (read) stable.0/114 (write) last.1/113 (write) stable.0/114 (write) stable.0/114 (read) speed_level/86 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: Speed_Set/89 Touch_Read/112 
+Speed_Set/89 (Speed_Set)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: speed_level/86 (write) step_ms/87 (write) step_ms/87 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Slider_Poll/90 
+  Calls: printf/111 Speed_Draw/88 
+Speed_Draw/88 (Speed_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: speed_level/86 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Speed_Set/89 
+  Calls: LCD_WriteSpecial/110 
+step_ms/87 (step_ms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Speed_Set/89 (write) Speed_Set/89 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+speed_level/86 (speed_level)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Speed_Draw/88 (read) Speed_Set/89 (write) Slider_Poll/90 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+Title/85 (Title)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: track/84 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Action_Next/103 
+  Calls: LCD_WriteAlphanumericDisplay/109 
+track/84 (track)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Title/85 (read) Rhythm_Start/98 (read) Rhythm_Update/100 (read) Action_Next/103 (read) Action_Next/103 (write) Action_Next/103 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+Buttons_Read/83 (Buttons_Read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+Buttons_Init/82 (Buttons_Init)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+Delay/81 (Delay)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ticks/79 (read) ticks/79 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 main/106 main/106 
+  Calls: 
+SysTick_Handler/80 (SysTick_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ticks/79 (read) ticks/79 (write) touchcounter.2/107 (read) touchcounter.2/107 (read) touchcounter.2/107 (write) touchcounter.2/107 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_PeriodicProcess/108 
+ticks/79 (ticks)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: SysTick_Handler/80 (read) SysTick_Handler/80 (write) Delay/81 (read) Delay/81 (read) Rhythm_Start/98 (read) Rhythm_Update/100 (read) main/106 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+SysTick_Config/74 (SysTick_Config)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: __NVIC_SetPriority/59 
+__NVIC_SetPriority/59 (__NVIC_SetPriority)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: SysTick_Config/74 
+  Calls: 
+__enable_irq/28 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+Audio_Init/128 (Audio_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+Touch_Init/127 (Touch_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_ClearAll/126 (LCD_ClearAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_SetAll/125 (LCD_SetAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_Init/124 (LCD_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+SystemCoreClock/123 (SystemCoreClock)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: main/106 (read) 
+  Availability: not-ready
+  Varpool flags:
+ClockSetCoreClock/122 (ClockSetCoreClock)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LED_Init/121 (LED_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_WriteNumericDisplay/120 (LCD_WriteNumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Menu_Draw/105 
+  Calls: 
+snprintf/119 (snprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Menu_Draw/105 
+  Calls: 
+puts/118 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 Action_Pause/102 
+  Calls: 
+Audio_PlaySecondary/117 (Audio_PlaySecondary)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Rhythm_Update/100 
+  Calls: 
+Audio_PlayMain/116 (Audio_PlayMain)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: main/106 Rhythm_Update/100 
+  Calls: 
+Audio_Stop/115 (Audio_Stop)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Rhythm_Stop/99 Rhythm_Start/98 
+  Calls: 
+stable.0/114 (stable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Slider_Poll/90 (write) Slider_Poll/90 (read) Slider_Poll/90 (read) Slider_Poll/90 (write) Slider_Poll/90 (write) Slider_Poll/90 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+last.1/113 (last)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Slider_Poll/90 (write) Slider_Poll/90 (read) Slider_Poll/90 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+Touch_Read/112 (Touch_Read)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Slider_Poll/90 
+  Calls: 
+printf/111 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Action_Next/103 Rhythm_Start/98 Speed_Set/89 
+  Calls: 
+LCD_WriteSpecial/110 (LCD_WriteSpecial)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Speed_Draw/88 
+  Calls: 
+LCD_WriteAlphanumericDisplay/109 (LCD_WriteAlphanumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Title/85 
+  Calls: 
+Touch_PeriodicProcess/108 (Touch_PeriodicProcess)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SysTick_Handler/80 
+  Calls: 
+touchcounter.2/107 (touchcounter)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: SysTick_Handler/80 (read) SysTick_Handler/80 (read) SysTick_Handler/80 (write) SysTick_Handler/80 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+main/106 (main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: SystemCoreClock/123 (read) speed_level/86 (read) ticks/79 (read) ticks/79 (read) menu/104 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Menu_Draw/105 Buttons_Read/83 Slider_Poll/90 Rhythm_Update/100 Delay/81 Audio_PlayMain/116 Speed_Set/89 Menu_Draw/105 Title/85 __enable_irq/28 Audio_Init/128 Buttons_Init/82 Touch_Init/127 Delay/81 LCD_ClearAll/126 Delay/81 LCD_SetAll/125 LCD_Init/124 SysTick_Config/74 puts/118 ClockSetCoreClock/122 Leds_Show/97 LED_Init/121 
+   Indirect callnum speculative call targets: 0
+Menu_Draw/105 (Menu_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: menu/104 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 main/106 
+  Calls: LCD_WriteNumericDisplay/120 snprintf/119 
+menu/104 (menu)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: Action_Play/101 (addr) Action_Pause/102 (addr) Action_Next/103 (addr) 
+  Referring: Menu_Draw/105 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+Action_Next/103 (Action_Next)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  References: track/84 (read) track/84 (write) track/84 (read) playing/92 (read) 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: Rhythm_Start/98 printf/111 Title/85 
+Action_Pause/102 (Action_Pause)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: puts/118 Rhythm_Stop/99 
+Action_Play/101 (Action_Play)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: Rhythm_Start/98 
+Rhythm_Update/100 (Rhythm_Update)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: ticks/79 (read) step_ms/87 (read) playing/92 (read) pulse_on/94 (read) pulse_end/96 (read) pulse_on/94 (write) next_step/95 (read) track/84 (read) rhythms/91 (read) step/93 (read) step_ms/87 (read) pulse_on/94 (write) pulse_end/96 (write) step_ms/87 (read) pulse_on/94 (write) pulse_end/96 (write) pulse_on/94 (write) next_step/95 (read) step_ms/87 (read) next_step/95 (write) step/93 (read) step/93 (write) step/93 (read) step/93 (write) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: Leds_Show/97 Audio_PlaySecondary/117 Leds_Show/97 Audio_PlayMain/116 Leds_Show/97 Leds_Show/97 
+Rhythm_Stop/99 (Rhythm_Stop)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: playing/92 (write) pulse_on/94 (write) 
+  Referring: 
+  Function flags: body
+  Called by: Action_Pause/102 
+  Calls: Audio_Stop/115 Leds_Show/97 
+Rhythm_Start/98 (Rhythm_Start)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: playing/92 (write) step/93 (write) pulse_on/94 (write) ticks/79 (read) next_step/95 (write) track/84 (read) rhythms/91 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Action_Next/103 Action_Play/101 
+  Calls: printf/111 Leds_Show/97 Audio_Stop/115 
+Leds_Show/97 (Leds_Show)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Stop/99 Rhythm_Start/98 
+  Calls: 
+pulse_end/96 (pulse_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+next_step/95 (next_step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+pulse_on/94 (pulse_on)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Stop/99 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (write) Rhythm_Update/100 (write) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+step/93 (step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (write) 
+  Availability: not-ready
+  Varpool flags: initialized
+playing/92 (playing)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Stop/99 (write) Rhythm_Update/100 (read) Action_Next/103 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+rhythms/91 (rhythms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Rhythm_Start/98 (read) Rhythm_Update/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+Slider_Poll/90 (Slider_Poll)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: last.1/113 (write) stable.0/114 (write) last.1/113 (read) stable.0/114 (read) stable.0/114 (read) stable.0/114 (write) last.1/113 (write) stable.0/114 (write) stable.0/114 (read) speed_level/86 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: Speed_Set/89 Touch_Read/112 
+Speed_Set/89 (Speed_Set)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: speed_level/86 (write) step_ms/87 (write) step_ms/87 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Slider_Poll/90 
+  Calls: printf/111 Speed_Draw/88 
+Speed_Draw/88 (Speed_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: speed_level/86 (read) 
+  Referring: 
+  Function flags: body
+  Called by: Speed_Set/89 
+  Calls: LCD_WriteSpecial/110 
+step_ms/87 (step_ms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Speed_Set/89 (write) Speed_Set/89 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+speed_level/86 (speed_level)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Speed_Draw/88 (read) Speed_Set/89 (write) Slider_Poll/90 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+Title/85 (Title)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: track/84 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 Action_Next/103 
+  Calls: LCD_WriteAlphanumericDisplay/109 
+track/84 (track)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: Title/85 (read) Rhythm_Start/98 (read) Rhythm_Update/100 (read) Action_Next/103 (read) Action_Next/103 (write) Action_Next/103 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+Buttons_Read/83 (Buttons_Read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+Buttons_Init/82 (Buttons_Init)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+Delay/81 (Delay)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ticks/79 (read) ticks/79 (read) 
+  Referring: 
+  Function flags: body
+  Called by: main/106 main/106 main/106 
+  Calls: 
+SysTick_Handler/80 (SysTick_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ticks/79 (read) ticks/79 (write) touchcounter.2/107 (read) touchcounter.2/107 (read) touchcounter.2/107 (write) touchcounter.2/107 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: Touch_PeriodicProcess/108 
+ticks/79 (ticks)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: SysTick_Handler/80 (read) SysTick_Handler/80 (write) Delay/81 (read) Delay/81 (read) Rhythm_Start/98 (read) Rhythm_Update/100 (read) main/106 (read) main/106 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+SysTick_Config/74 (SysTick_Config)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: __NVIC_SetPriority/59 
+__NVIC_SetPriority/59 (__NVIC_SetPriority)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: SysTick_Config/74 
+  Calls: 
+__enable_irq/28 (__enable_irq)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+Audio_Init/128 (Audio_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/106 
+  Calls: 
+Touch_Init/127 (Touch_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_ClearAll/126 (LCD_ClearAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_SetAll/125 (LCD_SetAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_Init/124 (LCD_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/106 
+  Calls: 
+SystemCoreClock/123 (SystemCoreClock)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: main/106 (read) 
+  Availability: not_available
+  Varpool flags:
+ClockSetCoreClock/122 (ClockSetCoreClock)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LED_Init/121 (LED_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/106 
+  Calls: 
+LCD_WriteNumericDisplay/120 (LCD_WriteNumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: Menu_Draw/105 
+  Calls: 
+snprintf/119 (snprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: Menu_Draw/105 
+  Calls: 
+puts/118 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/106 Action_Pause/102 
+  Calls: 
+Audio_PlaySecondary/117 (Audio_PlaySecondary)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: Rhythm_Update/100 
+  Calls: 
+Audio_PlayMain/116 (Audio_PlayMain)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: main/106 Rhythm_Update/100 
+  Calls: 
+Audio_Stop/115 (Audio_Stop)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: Rhythm_Stop/99 Rhythm_Start/98 
+  Calls: 
+stable.0/114 (stable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Slider_Poll/90 (write) Slider_Poll/90 (read) Slider_Poll/90 (read) Slider_Poll/90 (write) Slider_Poll/90 (write) Slider_Poll/90 (read) 
+  Availability: available
+  Varpool flags: initialized
+last.1/113 (last)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Slider_Poll/90 (write) Slider_Poll/90 (read) Slider_Poll/90 (write) 
+  Availability: available
+  Varpool flags: initialized
+Touch_Read/112 (Touch_Read)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: Slider_Poll/90 
+  Calls: 
+printf/111 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: Action_Next/103 Rhythm_Start/98 Speed_Set/89 
+  Calls: 
+LCD_WriteSpecial/110 (LCD_WriteSpecial)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: Speed_Draw/88 
+  Calls: 
+LCD_WriteAlphanumericDisplay/109 (LCD_WriteAlphanumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: Title/85 
+  Calls: 
+Touch_PeriodicProcess/108 (Touch_PeriodicProcess)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: SysTick_Handler/80 
+  Calls: 
+touchcounter.2/107 (touchcounter)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: SysTick_Handler/80 (read) SysTick_Handler/80 (read) SysTick_Handler/80 (write) SysTick_Handler/80 (write) 
+  Availability: available
+  Varpool flags: initialized
+main/106 (main)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: SystemCoreClock/123 (read) speed_level/86 (read) ticks/79 (read) ticks/79 (read) menu/104 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: Menu_Draw/105 Buttons_Read/83 Slider_Poll/90 Rhythm_Update/100 Delay/81 Audio_PlayMain/116 Speed_Set/89 Menu_Draw/105 Title/85 Audio_Init/128 Buttons_Init/82 Touch_Init/127 Delay/81 LCD_ClearAll/126 Delay/81 LCD_SetAll/125 LCD_Init/124 SysTick_Config/74 puts/118 ClockSetCoreClock/122 Leds_Show/97 LED_Init/121 
+   Indirect callnum speculative call targets: 0
+Menu_Draw/105 (Menu_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: menu/104 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: main/106 main/106 
+  Calls: LCD_WriteNumericDisplay/120 snprintf/119 
+menu/104 (menu)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: Action_Play/101 (addr) Action_Pause/102 (addr) Action_Next/103 (addr) 
+  Referring: Menu_Draw/105 (read) main/106 (read) 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+Action_Next/103 (Action_Next)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  Address is taken.
+  References: track/84 (read) track/84 (write) track/84 (read) playing/92 (read) 
+  Referring: menu/104 (addr) 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: Rhythm_Start/98 printf/111 Title/85 
+Action_Pause/102 (Action_Pause)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: puts/118 Rhythm_Stop/99 
+Action_Play/101 (Action_Play)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: Rhythm_Start/98 
+Rhythm_Update/100 (Rhythm_Update)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: ticks/79 (read) step_ms/87 (read) playing/92 (read) pulse_on/94 (read) pulse_end/96 (read) pulse_on/94 (write) next_step/95 (read) track/84 (read) rhythms/91 (read) step/93 (read) step_ms/87 (read) pulse_on/94 (write) pulse_end/96 (write) step_ms/87 (read) pulse_on/94 (write) pulse_end/96 (write) pulse_on/94 (write) next_step/95 (read) step_ms/87 (read) next_step/95 (write) step/93 (read) step/93 (write) step/93 (read) step/93 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: main/106 
+  Calls: Leds_Show/97 Audio_PlaySecondary/117 Leds_Show/97 Audio_PlayMain/116 Leds_Show/97 Leds_Show/97 
+Rhythm_Stop/99 (Rhythm_Stop)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: playing/92 (write) pulse_on/94 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: Action_Pause/102 
+  Calls: Audio_Stop/115 Leds_Show/97 
+Rhythm_Start/98 (Rhythm_Start)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: playing/92 (write) step/93 (write) pulse_on/94 (write) ticks/79 (read) next_step/95 (write) track/84 (read) rhythms/91 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: Action_Next/103 Action_Play/101 
+  Calls: printf/111 Leds_Show/97 Audio_Stop/115 
+Leds_Show/97 (Leds_Show)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: main/106 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Update/100 Rhythm_Stop/99 Rhythm_Start/98 
+  Calls: 
+pulse_end/96 (pulse_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (write) 
+  Availability: available
+  Varpool flags: initialized
+next_step/95 (next_step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (write) 
+  Availability: available
+  Varpool flags: initialized
+pulse_on/94 (pulse_on)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Stop/99 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (write) Rhythm_Update/100 (write) Rhythm_Update/100 (write) 
+  Availability: available
+  Varpool flags: initialized
+step/93 (step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Rhythm_Start/98 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (write) Rhythm_Update/100 (read) Rhythm_Update/100 (write) 
+  Availability: available
+  Varpool flags: initialized
+playing/92 (playing)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Rhythm_Stop/99 (write) Rhythm_Start/98 (write) Action_Next/103 (read) Rhythm_Update/100 (read) 
+  Availability: available
+  Varpool flags: initialized
+rhythms/91 (rhythms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Rhythm_Start/98 (read) Rhythm_Update/100 (read) 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+Slider_Poll/90 (Slider_Poll)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: last.1/113 (write) stable.0/114 (write) last.1/113 (read) stable.0/114 (read) stable.0/114 (read) stable.0/114 (write) last.1/113 (write) stable.0/114 (write) stable.0/114 (read) speed_level/86 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: main/106 
+  Calls: Speed_Set/89 Touch_Read/112 
+Speed_Set/89 (Speed_Set)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: speed_level/86 (write) step_ms/87 (write) step_ms/87 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: main/106 Slider_Poll/90 
+  Calls: printf/111 Speed_Draw/88 
+Speed_Draw/88 (Speed_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: speed_level/86 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: Speed_Set/89 
+  Calls: LCD_WriteSpecial/110 
+step_ms/87 (step_ms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Speed_Set/89 (write) Speed_Set/89 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) Rhythm_Update/100 (read) 
+  Availability: available
+  Varpool flags: initialized
+speed_level/86 (speed_level)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Speed_Set/89 (write) Slider_Poll/90 (read) Speed_Draw/88 (read) main/106 (read) 
+  Availability: available
+  Varpool flags: initialized
+Title/85 (Title)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: track/84 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: main/106 Action_Next/103 
+  Calls: LCD_WriteAlphanumericDisplay/109 
+track/84 (track)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: Title/85 (read) Action_Next/103 (read) Rhythm_Start/98 (read) Action_Next/103 (read) Action_Next/103 (write) Rhythm_Update/100 (read) 
+  Availability: available
+  Varpool flags: initialized
+Buttons_Read/83 (Buttons_Read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+Buttons_Init/82 (Buttons_Init)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: main/106 
+  Calls: 
+Delay/81 (Delay)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: ticks/79 (read) ticks/79 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: main/106 main/106 main/106 
+  Calls: 
+SysTick_Handler/80 (SysTick_Handler)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: ticks/79 (read) ticks/79 (write) touchcounter.2/107 (read) touchcounter.2/107 (read) touchcounter.2/107 (write) touchcounter.2/107 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: Touch_PeriodicProcess/108 
+ticks/79 (ticks)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: SysTick_Handler/80 (read) Rhythm_Start/98 (read) Delay/81 (read) Rhythm_Update/100 (read) SysTick_Handler/80 (write) Delay/81 (read) main/106 (read) main/106 (read) 
+  Availability: available
+  Varpool flags: initialized
+SysTick_Config/74 (SysTick_Config)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: main/106 
+  Calls: __NVIC_SetPriority/59 
+__NVIC_SetPriority/59 (__NVIC_SetPriority)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: SysTick_Config/74 
+  Calls: 
+Trivially needed variables: stable.0/114 last.1/113 touchcounter.2/107 menu/104 pulse_end/96 next_step/95 pulse_on/94 step/93 playing/92 rhythms/91 step_ms/87 speed_level/86 track/84 ticks/79
+Removing variables:
+
+Final Symbol table:
+
+Audio_Init/128 (Audio_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+Touch_Init/127 (Touch_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_ClearAll/126 (LCD_ClearAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_SetAll/125 (LCD_SetAll)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_Init/124 (LCD_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+SystemCoreClock/123 (SystemCoreClock)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+ClockSetCoreClock/122 (ClockSetCoreClock)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+LED_Init/121 (LED_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_WriteNumericDisplay/120 (LCD_WriteNumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+snprintf/119 (snprintf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+puts/118 (__builtin_puts)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+Audio_PlaySecondary/117 (Audio_PlaySecondary)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+Audio_PlayMain/116 (Audio_PlayMain)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+Audio_Stop/115 (Audio_Stop)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+stable.0/114 (stable)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.stable.0 (implicit_section)
+  Aux: @00000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+last.1/113 (last)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.data.last.1 (implicit_section)
+  Aux: @0ac8fcf0
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+Touch_Read/112 (Touch_Read)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+printf/111 (printf)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_WriteSpecial/110 (LCD_WriteSpecial)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_WriteAlphanumericDisplay/109 (LCD_WriteAlphanumericDisplay)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+Touch_PeriodicProcess/108 (Touch_PeriodicProcess)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+touchcounter.2/107 (touchcounter)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.touchcounter.2 (implicit_section)
+  Aux: @0ac8fca8
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+main/106 (main)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.main (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Menu_Draw/105 (Menu_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Menu_Draw (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+menu/104 (menu)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.menu (implicit_section)
+  Aux: @0ac8f8b8
+  References: Action_Play/101 (addr) Action_Pause/102 (addr) Action_Next/103 (addr) 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+Action_Next/103 (Action_Next)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Action_Next (implicit_section)
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Action_Pause/102 (Action_Pause)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Action_Pause (implicit_section)
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Action_Play/101 (Action_Play)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Action_Play (implicit_section)
+  Address is taken.
+  References: 
+  Referring: menu/104 (addr) 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Rhythm_Update/100 (Rhythm_Update)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Rhythm_Update (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Rhythm_Stop/99 (Rhythm_Stop)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Rhythm_Stop (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Rhythm_Start/98 (Rhythm_Start)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Rhythm_Start (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Leds_Show/97 (Leds_Show)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Leds_Show (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+pulse_end/96 (pulse_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.pulse_end (implicit_section)
+  Aux: @0ac8f828
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+next_step/95 (next_step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.next_step (implicit_section)
+  Aux: @0ac8f798
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+pulse_on/94 (pulse_on)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.pulse_on (implicit_section)
+  Aux: @0ac8f750
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+step/93 (step)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.step (implicit_section)
+  Aux: @0ac8f708
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+playing/92 (playing)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.playing (implicit_section)
+  Aux: @0ac8f6c0
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+rhythms/91 (rhythms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.rodata.rhythms (implicit_section)
+  Aux: @0ac8f678
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+Slider_Poll/90 (Slider_Poll)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Slider_Poll (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Speed_Set/89 (Speed_Set)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Speed_Set (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Speed_Draw/88 (Speed_Draw)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Speed_Draw (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+step_ms/87 (step_ms)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.data.step_ms (implicit_section)
+  Aux: @0ac8f630
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+speed_level/86 (speed_level)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.data.speed_level (implicit_section)
+  Aux: @0ac8f5e8
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+Title/85 (Title)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Title (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+track/84 (track)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.track (implicit_section)
+  Aux: @0ac8f5a0
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+Buttons_Read/83 (Buttons_Read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Buttons_Read (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Buttons_Init/82 (Buttons_Init)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.Buttons_Init (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+Delay/81 (Delay)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.Delay (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Handler/80 (SysTick_Handler)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.SysTick_Handler (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+ticks/79 (ticks)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.ticks (implicit_section)
+  Aux: @0ac8f558
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+SysTick_Config/74 (SysTick_Config)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.SysTick_Config (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/59 (__NVIC_SetPriority)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.__NVIC_SetPriority (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 

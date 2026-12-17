@@ -1,0 +1,3352 @@
+Trivially needed symbols: Default_Handler/53 _main/52 SystemInit/51 Reset_Handler/50 __Vectors/49 EMU_IRQHandler/48 EBI_IRQHandler/47 AES_IRQHandler/46 MSC_IRQHandler/45 LCD_IRQHandler/44 VCMP_IRQHandler/43 CMU_IRQHandler/42 BURTC_IRQHandler/41 RTC_IRQHandler/40 PCNT2_IRQHandler/39 PCNT1_IRQHandler/38 PCNT0_IRQHandler/37 LETIMER0_IRQHandler/36 LEUART1_IRQHandler/35 LEUART0_IRQHandler/34 UART1_TX_IRQHandler/33 UART1_RX_IRQHandler/32 UART0_TX_IRQHandler/31 UART0_RX_IRQHandler/30 USART2_TX_IRQHandler/29 USART2_RX_IRQHandler/28 LESENSE_IRQHandler/27 USART1_TX_IRQHandler/26 USART1_RX_IRQHandler/25 TIMER3_IRQHandler/24 TIMER2_IRQHandler/23 TIMER1_IRQHandler/22 GPIO_ODD_IRQHandler/21 I2C1_IRQHandler/20 I2C0_IRQHandler/19 DAC0_IRQHandler/18 ADC0_IRQHandler/17 ACMP0_IRQHandler/16 USB_IRQHandler/15 USART0_TX_IRQHandler/14 USART0_RX_IRQHandler/13 TIMER0_IRQHandler/12 GPIO_EVEN_IRQHandler/11 DMA_IRQHandler/10 SysTick_Handler/9 PendSV_Handler/8 SVC_Handler/7 DebugMon_Handler/6 UsageFault_Handler/5 BusFault_Handler/4 MemManage_Handler/3 HardFault_Handler/2 NMI_Handler/1
+
+
+Initial Symbol table:
+
+main/60 (main)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Reset_Handler/50 
+  Calls: 
+__bss_end__/59 (__bss_end__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__bss_start__/58 (__bss_start__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__data_end__/57 (__data_end__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__data_start__/56 (__data_start__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__etext/55 (__etext)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__StackTop/54 (__StackTop)
+  Type: function
+  Visibility: semantic_interposition external public
+  Address is taken.
+  References: 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+Default_Handler/53 (Default_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Address is taken.
+  Aux: @025f3020
+  References: 
+  Referring: EMU_IRQHandler/48 (alias) EBI_IRQHandler/47 (alias) AES_IRQHandler/46 (alias) MSC_IRQHandler/45 (alias) LCD_IRQHandler/44 (alias) VCMP_IRQHandler/43 (alias) CMU_IRQHandler/42 (alias) BURTC_IRQHandler/41 (alias) RTC_IRQHandler/40 (alias) PCNT2_IRQHandler/39 (alias) PCNT1_IRQHandler/38 (alias) PCNT0_IRQHandler/37 (alias) LETIMER0_IRQHandler/36 (alias) LEUART1_IRQHandler/35 (alias) LEUART0_IRQHandler/34 (alias) UART1_TX_IRQHandler/33 (alias) UART1_RX_IRQHandler/32 (alias) UART0_TX_IRQHandler/31 (alias) UART0_RX_IRQHandler/30 (alias) USART2_TX_IRQHandler/29 (alias) USART2_RX_IRQHandler/28 (alias) LESENSE_IRQHandler/27 (alias) USART1_TX_IRQHandler/26 (alias) USART1_RX_IRQHandler/25 (alias) TIMER3_IRQHandler/24 (alias) TIMER2_IRQHandler/23 (alias) TIMER1_IRQHandler/22 (alias) GPIO_ODD_IRQHandler/21 (alias) I2C1_IRQHandler/20 (alias) I2C0_IRQHandler/19 (alias) DAC0_IRQHandler/18 (alias) ADC0_IRQHandler/17 (alias) ACMP0_IRQHandler/16 (alias) USB_IRQHandler/15 (alias) USART0_TX_IRQHandler/14 (alias) USART0_RX_IRQHandler/13 (alias) TIMER0_IRQHandler/12 (alias) GPIO_EVEN_IRQHandler/11 (alias) DMA_IRQHandler/10 (alias) SysTick_Handler/9 (alias) PendSV_Handler/8 (alias) SVC_Handler/7 (alias) DebugMon_Handler/6 (alias) UsageFault_Handler/5 (alias) BusFault_Handler/4 (alias) MemManage_Handler/3 (alias) HardFault_Handler/2 (alias) NMI_Handler/1 (alias) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: 
+_main/52 (_main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Aux: @0af1d1f8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Reset_Handler/50 
+  Calls: 
+SystemInit/51 (SystemInit)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Aux: @0af1d000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Reset_Handler/50 
+  Calls: 
+Reset_Handler/50 (Reset_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Address is taken.
+  Aux: @0aef5c78
+  References: __etext/55 (addr) __data_start__/56 (addr) __data_end__/57 (addr) __bss_start__/58 (addr) __bss_end__/59 (addr) 
+  Referring: __Vectors/49 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: main/60 _main/52 SystemInit/51 
+__Vectors/49 (__Vectors)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public section:.vectors
+  Aux: @0aef5dc8
+  References: __StackTop/54 (addr) Reset_Handler/50 (addr) NMI_Handler/1 (addr) HardFault_Handler/2 (addr) MemManage_Handler/3 (addr) BusFault_Handler/4 (addr) UsageFault_Handler/5 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) SVC_Handler/7 (addr) DebugMon_Handler/6 (addr) Default_Handler/53 (addr) PendSV_Handler/8 (addr) SysTick_Handler/9 (addr) DMA_IRQHandler/10 (addr) GPIO_EVEN_IRQHandler/11 (addr) TIMER0_IRQHandler/12 (addr) USART0_RX_IRQHandler/13 (addr) USART0_TX_IRQHandler/14 (addr) USB_IRQHandler/15 (addr) ACMP0_IRQHandler/16 (addr) ADC0_IRQHandler/17 (addr) DAC0_IRQHandler/18 (addr) I2C0_IRQHandler/19 (addr) I2C1_IRQHandler/20 (addr) GPIO_ODD_IRQHandler/21 (addr) TIMER1_IRQHandler/22 (addr) TIMER2_IRQHandler/23 (addr) TIMER3_IRQHandler/24 (addr) USART1_RX_IRQHandler/25 (addr) USART1_TX_IRQHandler/26 (addr) LESENSE_IRQHandler/27 (addr) USART2_RX_IRQHandler/28 (addr) USART2_TX_IRQHandler/29 (addr) UART0_RX_IRQHandler/30 (addr) UART0_TX_IRQHandler/31 (addr) UART1_RX_IRQHandler/32 (addr) UART1_TX_IRQHandler/33 (addr) LEUART0_IRQHandler/34 (addr) LEUART1_IRQHandler/35 (addr) LETIMER0_IRQHandler/36 (addr) PCNT0_IRQHandler/37 (addr) PCNT1_IRQHandler/38 (addr) PCNT2_IRQHandler/39 (addr) RTC_IRQHandler/40 (addr) BURTC_IRQHandler/41 (addr) CMU_IRQHandler/42 (addr) VCMP_IRQHandler/43 (addr) LCD_IRQHandler/44 (addr) MSC_IRQHandler/45 (addr) AES_IRQHandler/46 (addr) EBI_IRQHandler/47 (addr) EMU_IRQHandler/48 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+EMU_IRQHandler/48 (EMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0ac4f480
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+EBI_IRQHandler/47 (EBI_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef5bd0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+AES_IRQHandler/46 (AES_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef5a80
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+MSC_IRQHandler/45 (MSC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef5930
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_IRQHandler/44 (LCD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef57e0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+VCMP_IRQHandler/43 (VCMP_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef5690
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+CMU_IRQHandler/42 (CMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef5540
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+BURTC_IRQHandler/41 (BURTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef53f0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+RTC_IRQHandler/40 (RTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef52a0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT2_IRQHandler/39 (PCNT2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef5150
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT1_IRQHandler/38 (PCNT1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef5000
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT0_IRQHandler/37 (PCNT0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef2e70
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LETIMER0_IRQHandler/36 (LETIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef2d20
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART1_IRQHandler/35 (LEUART1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef2bd0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART0_IRQHandler/34 (LEUART0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef2a80
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_TX_IRQHandler/33 (UART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef2930
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_RX_IRQHandler/32 (UART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef27e0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_TX_IRQHandler/31 (UART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef2690
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_RX_IRQHandler/30 (UART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef2540
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_TX_IRQHandler/29 (USART2_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef23f0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_RX_IRQHandler/28 (USART2_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef22a0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LESENSE_IRQHandler/27 (LESENSE_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef2150
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_TX_IRQHandler/26 (USART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef2000
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_RX_IRQHandler/25 (USART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef0e70
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER3_IRQHandler/24 (TIMER3_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef0d20
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER2_IRQHandler/23 (TIMER2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef0bd0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER1_IRQHandler/22 (TIMER1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef0a80
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_ODD_IRQHandler/21 (GPIO_ODD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef0930
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+I2C1_IRQHandler/20 (I2C1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef07e0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+I2C0_IRQHandler/19 (I2C0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef0690
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DAC0_IRQHandler/18 (DAC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef0540
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+ADC0_IRQHandler/17 (ADC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef03f0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+ACMP0_IRQHandler/16 (ACMP0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef02a0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USB_IRQHandler/15 (USB_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef0150
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_TX_IRQHandler/14 (USART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aef0000
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_RX_IRQHandler/13 (USART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeeee70
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER0_IRQHandler/12 (TIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeeed20
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_EVEN_IRQHandler/11 (GPIO_EVEN_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeeebd0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DMA_IRQHandler/10 (DMA_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeeea80
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Handler/9 (SysTick_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeee930
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PendSV_Handler/8 (PendSV_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeee7e0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+SVC_Handler/7 (SVC_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeee690
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DebugMon_Handler/6 (DebugMon_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeee540
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UsageFault_Handler/5 (UsageFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeee3f0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+BusFault_Handler/4 (BusFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeee2a0
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+MemManage_Handler/3 (MemManage_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeee150
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+HardFault_Handler/2 (HardFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeee000
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+NMI_Handler/1 (NMI_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  Aux: @0aeaae70
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+main/60 (main)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Reset_Handler/50 
+  Calls: 
+__bss_end__/59 (__bss_end__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__bss_start__/58 (__bss_start__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__data_end__/57 (__data_end__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__data_start__/56 (__data_start__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__etext/55 (__etext)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__StackTop/54 (__StackTop)
+  Type: function
+  Visibility: semantic_interposition external public
+  Address is taken.
+  References: 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+Default_Handler/53 (Default_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Address is taken.
+  References: 
+  Referring: EMU_IRQHandler/48 (alias) EBI_IRQHandler/47 (alias) AES_IRQHandler/46 (alias) MSC_IRQHandler/45 (alias) LCD_IRQHandler/44 (alias) VCMP_IRQHandler/43 (alias) CMU_IRQHandler/42 (alias) BURTC_IRQHandler/41 (alias) RTC_IRQHandler/40 (alias) PCNT2_IRQHandler/39 (alias) PCNT1_IRQHandler/38 (alias) PCNT0_IRQHandler/37 (alias) LETIMER0_IRQHandler/36 (alias) LEUART1_IRQHandler/35 (alias) LEUART0_IRQHandler/34 (alias) UART1_TX_IRQHandler/33 (alias) UART1_RX_IRQHandler/32 (alias) UART0_TX_IRQHandler/31 (alias) UART0_RX_IRQHandler/30 (alias) USART2_TX_IRQHandler/29 (alias) USART2_RX_IRQHandler/28 (alias) LESENSE_IRQHandler/27 (alias) USART1_TX_IRQHandler/26 (alias) USART1_RX_IRQHandler/25 (alias) TIMER3_IRQHandler/24 (alias) TIMER2_IRQHandler/23 (alias) TIMER1_IRQHandler/22 (alias) GPIO_ODD_IRQHandler/21 (alias) I2C1_IRQHandler/20 (alias) I2C0_IRQHandler/19 (alias) DAC0_IRQHandler/18 (alias) ADC0_IRQHandler/17 (alias) ACMP0_IRQHandler/16 (alias) USB_IRQHandler/15 (alias) USART0_TX_IRQHandler/14 (alias) USART0_RX_IRQHandler/13 (alias) TIMER0_IRQHandler/12 (alias) GPIO_EVEN_IRQHandler/11 (alias) DMA_IRQHandler/10 (alias) SysTick_Handler/9 (alias) PendSV_Handler/8 (alias) SVC_Handler/7 (alias) DebugMon_Handler/6 (alias) UsageFault_Handler/5 (alias) BusFault_Handler/4 (alias) MemManage_Handler/3 (alias) HardFault_Handler/2 (alias) NMI_Handler/1 (alias) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: 
+_main/52 (_main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Reset_Handler/50 
+  Calls: 
+SystemInit/51 (SystemInit)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Reset_Handler/50 
+  Calls: 
+Reset_Handler/50 (Reset_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Address is taken.
+  References: __etext/55 (addr) __data_start__/56 (addr) __data_end__/57 (addr) __bss_start__/58 (addr) __bss_end__/59 (addr) 
+  Referring: __Vectors/49 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: main/60 _main/52 SystemInit/51 
+__Vectors/49 (__Vectors)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public section:.vectors
+  References: __StackTop/54 (addr) Reset_Handler/50 (addr) NMI_Handler/1 (addr) HardFault_Handler/2 (addr) MemManage_Handler/3 (addr) BusFault_Handler/4 (addr) UsageFault_Handler/5 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) SVC_Handler/7 (addr) DebugMon_Handler/6 (addr) Default_Handler/53 (addr) PendSV_Handler/8 (addr) SysTick_Handler/9 (addr) DMA_IRQHandler/10 (addr) GPIO_EVEN_IRQHandler/11 (addr) TIMER0_IRQHandler/12 (addr) USART0_RX_IRQHandler/13 (addr) USART0_TX_IRQHandler/14 (addr) USB_IRQHandler/15 (addr) ACMP0_IRQHandler/16 (addr) ADC0_IRQHandler/17 (addr) DAC0_IRQHandler/18 (addr) I2C0_IRQHandler/19 (addr) I2C1_IRQHandler/20 (addr) GPIO_ODD_IRQHandler/21 (addr) TIMER1_IRQHandler/22 (addr) TIMER2_IRQHandler/23 (addr) TIMER3_IRQHandler/24 (addr) USART1_RX_IRQHandler/25 (addr) USART1_TX_IRQHandler/26 (addr) LESENSE_IRQHandler/27 (addr) USART2_RX_IRQHandler/28 (addr) USART2_TX_IRQHandler/29 (addr) UART0_RX_IRQHandler/30 (addr) UART0_TX_IRQHandler/31 (addr) UART1_RX_IRQHandler/32 (addr) UART1_TX_IRQHandler/33 (addr) LEUART0_IRQHandler/34 (addr) LEUART1_IRQHandler/35 (addr) LETIMER0_IRQHandler/36 (addr) PCNT0_IRQHandler/37 (addr) PCNT1_IRQHandler/38 (addr) PCNT2_IRQHandler/39 (addr) RTC_IRQHandler/40 (addr) BURTC_IRQHandler/41 (addr) CMU_IRQHandler/42 (addr) VCMP_IRQHandler/43 (addr) LCD_IRQHandler/44 (addr) MSC_IRQHandler/45 (addr) AES_IRQHandler/46 (addr) EBI_IRQHandler/47 (addr) EMU_IRQHandler/48 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+EMU_IRQHandler/48 (EMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+EBI_IRQHandler/47 (EBI_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+AES_IRQHandler/46 (AES_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+MSC_IRQHandler/45 (MSC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_IRQHandler/44 (LCD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+VCMP_IRQHandler/43 (VCMP_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+CMU_IRQHandler/42 (CMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+BURTC_IRQHandler/41 (BURTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+RTC_IRQHandler/40 (RTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT2_IRQHandler/39 (PCNT2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT1_IRQHandler/38 (PCNT1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT0_IRQHandler/37 (PCNT0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LETIMER0_IRQHandler/36 (LETIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART1_IRQHandler/35 (LEUART1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART0_IRQHandler/34 (LEUART0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_TX_IRQHandler/33 (UART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_RX_IRQHandler/32 (UART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_TX_IRQHandler/31 (UART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_RX_IRQHandler/30 (UART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_TX_IRQHandler/29 (USART2_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_RX_IRQHandler/28 (USART2_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LESENSE_IRQHandler/27 (LESENSE_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_TX_IRQHandler/26 (USART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_RX_IRQHandler/25 (USART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER3_IRQHandler/24 (TIMER3_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER2_IRQHandler/23 (TIMER2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER1_IRQHandler/22 (TIMER1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_ODD_IRQHandler/21 (GPIO_ODD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+I2C1_IRQHandler/20 (I2C1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+I2C0_IRQHandler/19 (I2C0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DAC0_IRQHandler/18 (DAC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+ADC0_IRQHandler/17 (ADC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+ACMP0_IRQHandler/16 (ACMP0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USB_IRQHandler/15 (USB_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_TX_IRQHandler/14 (USART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_RX_IRQHandler/13 (USART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER0_IRQHandler/12 (TIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_EVEN_IRQHandler/11 (GPIO_EVEN_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DMA_IRQHandler/10 (DMA_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Handler/9 (SysTick_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PendSV_Handler/8 (PendSV_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+SVC_Handler/7 (SVC_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DebugMon_Handler/6 (DebugMon_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UsageFault_Handler/5 (UsageFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+BusFault_Handler/4 (BusFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+MemManage_Handler/3 (MemManage_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+HardFault_Handler/2 (HardFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+NMI_Handler/1 (NMI_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+
+
+Initial Symbol table:
+
+main/60 (main)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Reset_Handler/50 
+  Calls: 
+__bss_end__/59 (__bss_end__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__bss_start__/58 (__bss_start__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__data_end__/57 (__data_end__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__data_start__/56 (__data_start__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__etext/55 (__etext)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__StackTop/54 (__StackTop)
+  Type: function
+  Visibility: semantic_interposition external public
+  Address is taken.
+  References: 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+Default_Handler/53 (Default_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Address is taken.
+  References: 
+  Referring: EMU_IRQHandler/48 (alias) EBI_IRQHandler/47 (alias) AES_IRQHandler/46 (alias) MSC_IRQHandler/45 (alias) LCD_IRQHandler/44 (alias) VCMP_IRQHandler/43 (alias) CMU_IRQHandler/42 (alias) BURTC_IRQHandler/41 (alias) RTC_IRQHandler/40 (alias) PCNT2_IRQHandler/39 (alias) PCNT1_IRQHandler/38 (alias) PCNT0_IRQHandler/37 (alias) LETIMER0_IRQHandler/36 (alias) LEUART1_IRQHandler/35 (alias) LEUART0_IRQHandler/34 (alias) UART1_TX_IRQHandler/33 (alias) UART1_RX_IRQHandler/32 (alias) UART0_TX_IRQHandler/31 (alias) UART0_RX_IRQHandler/30 (alias) USART2_TX_IRQHandler/29 (alias) USART2_RX_IRQHandler/28 (alias) LESENSE_IRQHandler/27 (alias) USART1_TX_IRQHandler/26 (alias) USART1_RX_IRQHandler/25 (alias) TIMER3_IRQHandler/24 (alias) TIMER2_IRQHandler/23 (alias) TIMER1_IRQHandler/22 (alias) GPIO_ODD_IRQHandler/21 (alias) I2C1_IRQHandler/20 (alias) I2C0_IRQHandler/19 (alias) DAC0_IRQHandler/18 (alias) ADC0_IRQHandler/17 (alias) ACMP0_IRQHandler/16 (alias) USB_IRQHandler/15 (alias) USART0_TX_IRQHandler/14 (alias) USART0_RX_IRQHandler/13 (alias) TIMER0_IRQHandler/12 (alias) GPIO_EVEN_IRQHandler/11 (alias) DMA_IRQHandler/10 (alias) SysTick_Handler/9 (alias) PendSV_Handler/8 (alias) SVC_Handler/7 (alias) DebugMon_Handler/6 (alias) UsageFault_Handler/5 (alias) BusFault_Handler/4 (alias) MemManage_Handler/3 (alias) HardFault_Handler/2 (alias) NMI_Handler/1 (alias) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: 
+_main/52 (_main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Reset_Handler/50 
+  Calls: 
+SystemInit/51 (SystemInit)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Reset_Handler/50 
+  Calls: 
+Reset_Handler/50 (Reset_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Address is taken.
+  References: __etext/55 (addr) __data_start__/56 (addr) __data_end__/57 (addr) __bss_start__/58 (addr) __bss_end__/59 (addr) 
+  Referring: __Vectors/49 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: main/60 _main/52 SystemInit/51 
+__Vectors/49 (__Vectors)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public section:.vectors
+  References: __StackTop/54 (addr) Reset_Handler/50 (addr) NMI_Handler/1 (addr) HardFault_Handler/2 (addr) MemManage_Handler/3 (addr) BusFault_Handler/4 (addr) UsageFault_Handler/5 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) SVC_Handler/7 (addr) DebugMon_Handler/6 (addr) Default_Handler/53 (addr) PendSV_Handler/8 (addr) SysTick_Handler/9 (addr) DMA_IRQHandler/10 (addr) GPIO_EVEN_IRQHandler/11 (addr) TIMER0_IRQHandler/12 (addr) USART0_RX_IRQHandler/13 (addr) USART0_TX_IRQHandler/14 (addr) USB_IRQHandler/15 (addr) ACMP0_IRQHandler/16 (addr) ADC0_IRQHandler/17 (addr) DAC0_IRQHandler/18 (addr) I2C0_IRQHandler/19 (addr) I2C1_IRQHandler/20 (addr) GPIO_ODD_IRQHandler/21 (addr) TIMER1_IRQHandler/22 (addr) TIMER2_IRQHandler/23 (addr) TIMER3_IRQHandler/24 (addr) USART1_RX_IRQHandler/25 (addr) USART1_TX_IRQHandler/26 (addr) LESENSE_IRQHandler/27 (addr) USART2_RX_IRQHandler/28 (addr) USART2_TX_IRQHandler/29 (addr) UART0_RX_IRQHandler/30 (addr) UART0_TX_IRQHandler/31 (addr) UART1_RX_IRQHandler/32 (addr) UART1_TX_IRQHandler/33 (addr) LEUART0_IRQHandler/34 (addr) LEUART1_IRQHandler/35 (addr) LETIMER0_IRQHandler/36 (addr) PCNT0_IRQHandler/37 (addr) PCNT1_IRQHandler/38 (addr) PCNT2_IRQHandler/39 (addr) RTC_IRQHandler/40 (addr) BURTC_IRQHandler/41 (addr) CMU_IRQHandler/42 (addr) VCMP_IRQHandler/43 (addr) LCD_IRQHandler/44 (addr) MSC_IRQHandler/45 (addr) AES_IRQHandler/46 (addr) EBI_IRQHandler/47 (addr) EMU_IRQHandler/48 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+EMU_IRQHandler/48 (EMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+EBI_IRQHandler/47 (EBI_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+AES_IRQHandler/46 (AES_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+MSC_IRQHandler/45 (MSC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_IRQHandler/44 (LCD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+VCMP_IRQHandler/43 (VCMP_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+CMU_IRQHandler/42 (CMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+BURTC_IRQHandler/41 (BURTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+RTC_IRQHandler/40 (RTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT2_IRQHandler/39 (PCNT2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT1_IRQHandler/38 (PCNT1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT0_IRQHandler/37 (PCNT0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LETIMER0_IRQHandler/36 (LETIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART1_IRQHandler/35 (LEUART1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART0_IRQHandler/34 (LEUART0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_TX_IRQHandler/33 (UART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_RX_IRQHandler/32 (UART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_TX_IRQHandler/31 (UART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_RX_IRQHandler/30 (UART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_TX_IRQHandler/29 (USART2_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_RX_IRQHandler/28 (USART2_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LESENSE_IRQHandler/27 (LESENSE_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_TX_IRQHandler/26 (USART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_RX_IRQHandler/25 (USART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER3_IRQHandler/24 (TIMER3_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER2_IRQHandler/23 (TIMER2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER1_IRQHandler/22 (TIMER1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_ODD_IRQHandler/21 (GPIO_ODD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+I2C1_IRQHandler/20 (I2C1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+I2C0_IRQHandler/19 (I2C0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DAC0_IRQHandler/18 (DAC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+ADC0_IRQHandler/17 (ADC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+ACMP0_IRQHandler/16 (ACMP0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USB_IRQHandler/15 (USB_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_TX_IRQHandler/14 (USART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_RX_IRQHandler/13 (USART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER0_IRQHandler/12 (TIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_EVEN_IRQHandler/11 (GPIO_EVEN_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DMA_IRQHandler/10 (DMA_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Handler/9 (SysTick_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PendSV_Handler/8 (PendSV_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+SVC_Handler/7 (SVC_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DebugMon_Handler/6 (DebugMon_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UsageFault_Handler/5 (UsageFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+BusFault_Handler/4 (BusFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+MemManage_Handler/3 (MemManage_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+HardFault_Handler/2 (HardFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+NMI_Handler/1 (NMI_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+main/60 (main)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: Reset_Handler/50 
+  Calls: 
+__bss_end__/59 (__bss_end__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__bss_start__/58 (__bss_start__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__data_end__/57 (__data_end__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__data_start__/56 (__data_start__)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__etext/55 (__etext)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not-ready
+  Varpool flags:
+__StackTop/54 (__StackTop)
+  Type: function
+  Visibility: semantic_interposition external public
+  Address is taken.
+  References: 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+Default_Handler/53 (Default_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Address is taken.
+  References: 
+  Referring: EMU_IRQHandler/48 (alias) EBI_IRQHandler/47 (alias) AES_IRQHandler/46 (alias) MSC_IRQHandler/45 (alias) LCD_IRQHandler/44 (alias) VCMP_IRQHandler/43 (alias) CMU_IRQHandler/42 (alias) BURTC_IRQHandler/41 (alias) RTC_IRQHandler/40 (alias) PCNT2_IRQHandler/39 (alias) PCNT1_IRQHandler/38 (alias) PCNT0_IRQHandler/37 (alias) LETIMER0_IRQHandler/36 (alias) LEUART1_IRQHandler/35 (alias) LEUART0_IRQHandler/34 (alias) UART1_TX_IRQHandler/33 (alias) UART1_RX_IRQHandler/32 (alias) UART0_TX_IRQHandler/31 (alias) UART0_RX_IRQHandler/30 (alias) USART2_TX_IRQHandler/29 (alias) USART2_RX_IRQHandler/28 (alias) LESENSE_IRQHandler/27 (alias) USART1_TX_IRQHandler/26 (alias) USART1_RX_IRQHandler/25 (alias) TIMER3_IRQHandler/24 (alias) TIMER2_IRQHandler/23 (alias) TIMER1_IRQHandler/22 (alias) GPIO_ODD_IRQHandler/21 (alias) I2C1_IRQHandler/20 (alias) I2C0_IRQHandler/19 (alias) DAC0_IRQHandler/18 (alias) ADC0_IRQHandler/17 (alias) ACMP0_IRQHandler/16 (alias) USB_IRQHandler/15 (alias) USART0_TX_IRQHandler/14 (alias) USART0_RX_IRQHandler/13 (alias) TIMER0_IRQHandler/12 (alias) GPIO_EVEN_IRQHandler/11 (alias) DMA_IRQHandler/10 (alias) SysTick_Handler/9 (alias) PendSV_Handler/8 (alias) SVC_Handler/7 (alias) DebugMon_Handler/6 (alias) UsageFault_Handler/5 (alias) BusFault_Handler/4 (alias) MemManage_Handler/3 (alias) HardFault_Handler/2 (alias) NMI_Handler/1 (alias) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: 
+_main/52 (_main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Reset_Handler/50 
+  Calls: 
+SystemInit/51 (SystemInit)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: Reset_Handler/50 
+  Calls: 
+Reset_Handler/50 (Reset_Handler)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public weak
+  Address is taken.
+  References: __etext/55 (addr) __data_start__/56 (addr) __data_end__/57 (addr) __bss_start__/58 (addr) __bss_end__/59 (addr) 
+  Referring: __Vectors/49 (addr) 
+  Function flags: body
+  Called by: 
+  Calls: main/60 _main/52 SystemInit/51 
+__Vectors/49 (__Vectors)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public section:.vectors
+  References: __StackTop/54 (addr) Reset_Handler/50 (addr) NMI_Handler/1 (addr) HardFault_Handler/2 (addr) MemManage_Handler/3 (addr) BusFault_Handler/4 (addr) UsageFault_Handler/5 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) SVC_Handler/7 (addr) DebugMon_Handler/6 (addr) Default_Handler/53 (addr) PendSV_Handler/8 (addr) SysTick_Handler/9 (addr) DMA_IRQHandler/10 (addr) GPIO_EVEN_IRQHandler/11 (addr) TIMER0_IRQHandler/12 (addr) USART0_RX_IRQHandler/13 (addr) USART0_TX_IRQHandler/14 (addr) USB_IRQHandler/15 (addr) ACMP0_IRQHandler/16 (addr) ADC0_IRQHandler/17 (addr) DAC0_IRQHandler/18 (addr) I2C0_IRQHandler/19 (addr) I2C1_IRQHandler/20 (addr) GPIO_ODD_IRQHandler/21 (addr) TIMER1_IRQHandler/22 (addr) TIMER2_IRQHandler/23 (addr) TIMER3_IRQHandler/24 (addr) USART1_RX_IRQHandler/25 (addr) USART1_TX_IRQHandler/26 (addr) LESENSE_IRQHandler/27 (addr) USART2_RX_IRQHandler/28 (addr) USART2_TX_IRQHandler/29 (addr) UART0_RX_IRQHandler/30 (addr) UART0_TX_IRQHandler/31 (addr) UART1_RX_IRQHandler/32 (addr) UART1_TX_IRQHandler/33 (addr) LEUART0_IRQHandler/34 (addr) LEUART1_IRQHandler/35 (addr) LETIMER0_IRQHandler/36 (addr) PCNT0_IRQHandler/37 (addr) PCNT1_IRQHandler/38 (addr) PCNT2_IRQHandler/39 (addr) RTC_IRQHandler/40 (addr) BURTC_IRQHandler/41 (addr) CMU_IRQHandler/42 (addr) VCMP_IRQHandler/43 (addr) LCD_IRQHandler/44 (addr) MSC_IRQHandler/45 (addr) AES_IRQHandler/46 (addr) EBI_IRQHandler/47 (addr) EMU_IRQHandler/48 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+EMU_IRQHandler/48 (EMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+EBI_IRQHandler/47 (EBI_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+AES_IRQHandler/46 (AES_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+MSC_IRQHandler/45 (MSC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_IRQHandler/44 (LCD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+VCMP_IRQHandler/43 (VCMP_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+CMU_IRQHandler/42 (CMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+BURTC_IRQHandler/41 (BURTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+RTC_IRQHandler/40 (RTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT2_IRQHandler/39 (PCNT2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT1_IRQHandler/38 (PCNT1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT0_IRQHandler/37 (PCNT0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LETIMER0_IRQHandler/36 (LETIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART1_IRQHandler/35 (LEUART1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART0_IRQHandler/34 (LEUART0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_TX_IRQHandler/33 (UART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_RX_IRQHandler/32 (UART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_TX_IRQHandler/31 (UART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_RX_IRQHandler/30 (UART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_TX_IRQHandler/29 (USART2_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_RX_IRQHandler/28 (USART2_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+LESENSE_IRQHandler/27 (LESENSE_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_TX_IRQHandler/26 (USART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_RX_IRQHandler/25 (USART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER3_IRQHandler/24 (TIMER3_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER2_IRQHandler/23 (TIMER2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER1_IRQHandler/22 (TIMER1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_ODD_IRQHandler/21 (GPIO_ODD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+I2C1_IRQHandler/20 (I2C1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+I2C0_IRQHandler/19 (I2C0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DAC0_IRQHandler/18 (DAC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+ADC0_IRQHandler/17 (ADC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+ACMP0_IRQHandler/16 (ACMP0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USB_IRQHandler/15 (USB_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_TX_IRQHandler/14 (USART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_RX_IRQHandler/13 (USART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER0_IRQHandler/12 (TIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_EVEN_IRQHandler/11 (GPIO_EVEN_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DMA_IRQHandler/10 (DMA_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Handler/9 (SysTick_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+PendSV_Handler/8 (PendSV_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+SVC_Handler/7 (SVC_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+DebugMon_Handler/6 (DebugMon_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+UsageFault_Handler/5 (UsageFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+BusFault_Handler/4 (BusFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+MemManage_Handler/3 (MemManage_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+HardFault_Handler/2 (HardFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+NMI_Handler/1 (NMI_Handler)
+  Type: function definition analyzed alias
+  Visibility: semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+main/60 (main)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: Reset_Handler/50 
+  Calls: 
+__bss_end__/59 (__bss_end__)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not_available
+  Varpool flags:
+__bss_start__/58 (__bss_start__)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not_available
+  Varpool flags:
+__data_end__/57 (__data_end__)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not_available
+  Varpool flags:
+__data_start__/56 (__data_start__)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not_available
+  Varpool flags:
+__etext/55 (__etext)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: Reset_Handler/50 (addr) 
+  Availability: not_available
+  Varpool flags:
+__StackTop/54 (__StackTop)
+  Type: function
+  Visibility: semantic_interposition external public
+  Address is taken.
+  References: 
+  Referring: __Vectors/49 (addr) 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+Default_Handler/53 (Default_Handler)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public weak
+  Address is taken.
+  References: 
+  Referring: EMU_IRQHandler/48 (alias) EBI_IRQHandler/47 (alias) AES_IRQHandler/46 (alias) MSC_IRQHandler/45 (alias) LCD_IRQHandler/44 (alias) VCMP_IRQHandler/43 (alias) CMU_IRQHandler/42 (alias) BURTC_IRQHandler/41 (alias) RTC_IRQHandler/40 (alias) PCNT2_IRQHandler/39 (alias) PCNT1_IRQHandler/38 (alias) PCNT0_IRQHandler/37 (alias) LETIMER0_IRQHandler/36 (alias) LEUART1_IRQHandler/35 (alias) LEUART0_IRQHandler/34 (alias) UART1_TX_IRQHandler/33 (alias) UART1_RX_IRQHandler/32 (alias) UART0_TX_IRQHandler/31 (alias) UART0_RX_IRQHandler/30 (alias) USART2_TX_IRQHandler/29 (alias) USART2_RX_IRQHandler/28 (alias) LESENSE_IRQHandler/27 (alias) USART1_TX_IRQHandler/26 (alias) USART1_RX_IRQHandler/25 (alias) TIMER3_IRQHandler/24 (alias) TIMER2_IRQHandler/23 (alias) TIMER1_IRQHandler/22 (alias) GPIO_ODD_IRQHandler/21 (alias) I2C1_IRQHandler/20 (alias) I2C0_IRQHandler/19 (alias) DAC0_IRQHandler/18 (alias) ADC0_IRQHandler/17 (alias) ACMP0_IRQHandler/16 (alias) USB_IRQHandler/15 (alias) USART0_TX_IRQHandler/14 (alias) USART0_RX_IRQHandler/13 (alias) TIMER0_IRQHandler/12 (alias) GPIO_EVEN_IRQHandler/11 (alias) DMA_IRQHandler/10 (alias) SysTick_Handler/9 (alias) PendSV_Handler/8 (alias) SVC_Handler/7 (alias) DebugMon_Handler/6 (alias) UsageFault_Handler/5 (alias) BusFault_Handler/4 (alias) MemManage_Handler/3 (alias) HardFault_Handler/2 (alias) NMI_Handler/1 (alias) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags: body
+  Called by: 
+  Calls: 
+_main/52 (_main)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Availability: overwritable
+  Function flags: body
+  Called by: Reset_Handler/50 
+  Calls: 
+SystemInit/51 (SystemInit)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public weak
+  References: 
+  Referring: 
+  Availability: overwritable
+  Function flags: body
+  Called by: Reset_Handler/50 
+  Calls: 
+Reset_Handler/50 (Reset_Handler)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public weak
+  Address is taken.
+  References: __etext/55 (addr) __data_start__/56 (addr) __data_end__/57 (addr) __bss_start__/58 (addr) __bss_end__/59 (addr) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags: body
+  Called by: 
+  Calls: main/60 _main/52 SystemInit/51 
+__Vectors/49 (__Vectors)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public section:.vectors
+  References: __StackTop/54 (addr) Reset_Handler/50 (addr) NMI_Handler/1 (addr) HardFault_Handler/2 (addr) MemManage_Handler/3 (addr) BusFault_Handler/4 (addr) UsageFault_Handler/5 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) SVC_Handler/7 (addr) DebugMon_Handler/6 (addr) Default_Handler/53 (addr) PendSV_Handler/8 (addr) SysTick_Handler/9 (addr) DMA_IRQHandler/10 (addr) GPIO_EVEN_IRQHandler/11 (addr) TIMER0_IRQHandler/12 (addr) USART0_RX_IRQHandler/13 (addr) USART0_TX_IRQHandler/14 (addr) USB_IRQHandler/15 (addr) ACMP0_IRQHandler/16 (addr) ADC0_IRQHandler/17 (addr) DAC0_IRQHandler/18 (addr) I2C0_IRQHandler/19 (addr) I2C1_IRQHandler/20 (addr) GPIO_ODD_IRQHandler/21 (addr) TIMER1_IRQHandler/22 (addr) TIMER2_IRQHandler/23 (addr) TIMER3_IRQHandler/24 (addr) USART1_RX_IRQHandler/25 (addr) USART1_TX_IRQHandler/26 (addr) LESENSE_IRQHandler/27 (addr) USART2_RX_IRQHandler/28 (addr) USART2_TX_IRQHandler/29 (addr) UART0_RX_IRQHandler/30 (addr) UART0_TX_IRQHandler/31 (addr) UART1_RX_IRQHandler/32 (addr) UART1_TX_IRQHandler/33 (addr) LEUART0_IRQHandler/34 (addr) LEUART1_IRQHandler/35 (addr) LETIMER0_IRQHandler/36 (addr) PCNT0_IRQHandler/37 (addr) PCNT1_IRQHandler/38 (addr) PCNT2_IRQHandler/39 (addr) RTC_IRQHandler/40 (addr) BURTC_IRQHandler/41 (addr) CMU_IRQHandler/42 (addr) VCMP_IRQHandler/43 (addr) LCD_IRQHandler/44 (addr) MSC_IRQHandler/45 (addr) AES_IRQHandler/46 (addr) EBI_IRQHandler/47 (addr) EMU_IRQHandler/48 (addr) 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+EMU_IRQHandler/48 (EMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+EBI_IRQHandler/47 (EBI_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+AES_IRQHandler/46 (AES_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+MSC_IRQHandler/45 (MSC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_IRQHandler/44 (LCD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+VCMP_IRQHandler/43 (VCMP_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+CMU_IRQHandler/42 (CMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+BURTC_IRQHandler/41 (BURTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+RTC_IRQHandler/40 (RTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT2_IRQHandler/39 (PCNT2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT1_IRQHandler/38 (PCNT1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT0_IRQHandler/37 (PCNT0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+LETIMER0_IRQHandler/36 (LETIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART1_IRQHandler/35 (LEUART1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART0_IRQHandler/34 (LEUART0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_TX_IRQHandler/33 (UART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_RX_IRQHandler/32 (UART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_TX_IRQHandler/31 (UART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_RX_IRQHandler/30 (UART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_TX_IRQHandler/29 (USART2_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_RX_IRQHandler/28 (USART2_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+LESENSE_IRQHandler/27 (LESENSE_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_TX_IRQHandler/26 (USART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_RX_IRQHandler/25 (USART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER3_IRQHandler/24 (TIMER3_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER2_IRQHandler/23 (TIMER2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER1_IRQHandler/22 (TIMER1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_ODD_IRQHandler/21 (GPIO_ODD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+I2C1_IRQHandler/20 (I2C1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+I2C0_IRQHandler/19 (I2C0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+DAC0_IRQHandler/18 (DAC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+ADC0_IRQHandler/17 (ADC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+ACMP0_IRQHandler/16 (ACMP0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USB_IRQHandler/15 (USB_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_TX_IRQHandler/14 (USART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_RX_IRQHandler/13 (USART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER0_IRQHandler/12 (TIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_EVEN_IRQHandler/11 (GPIO_EVEN_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+DMA_IRQHandler/10 (DMA_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Handler/9 (SysTick_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+PendSV_Handler/8 (PendSV_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+SVC_Handler/7 (SVC_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+DebugMon_Handler/6 (DebugMon_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+UsageFault_Handler/5 (UsageFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+BusFault_Handler/4 (BusFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+MemManage_Handler/3 (MemManage_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+HardFault_Handler/2 (HardFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+NMI_Handler/1 (NMI_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition public weak
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+Trivially needed variables: __Vectors/49
+Removing variables:
+
+Final Symbol table:
+
+main/60 (main)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+__bss_end__/59 (__bss_end__)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+__bss_start__/58 (__bss_start__)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+__data_end__/57 (__data_end__)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+__data_start__/56 (__data_start__)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+__etext/55 (__etext)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+__StackTop/54 (__StackTop)
+  Type: function
+  Visibility: semantic_interposition external public
+  Address is taken.
+  References: 
+  Referring: __Vectors/49 (addr) 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+Default_Handler/53 (Default_Handler)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: 
+  Referring: EMU_IRQHandler/48 (alias) EBI_IRQHandler/47 (alias) AES_IRQHandler/46 (alias) MSC_IRQHandler/45 (alias) LCD_IRQHandler/44 (alias) VCMP_IRQHandler/43 (alias) CMU_IRQHandler/42 (alias) BURTC_IRQHandler/41 (alias) RTC_IRQHandler/40 (alias) PCNT2_IRQHandler/39 (alias) PCNT1_IRQHandler/38 (alias) PCNT0_IRQHandler/37 (alias) LETIMER0_IRQHandler/36 (alias) LEUART1_IRQHandler/35 (alias) LEUART0_IRQHandler/34 (alias) UART1_TX_IRQHandler/33 (alias) UART1_RX_IRQHandler/32 (alias) UART0_TX_IRQHandler/31 (alias) UART0_RX_IRQHandler/30 (alias) USART2_TX_IRQHandler/29 (alias) USART2_RX_IRQHandler/28 (alias) LESENSE_IRQHandler/27 (alias) USART1_TX_IRQHandler/26 (alias) USART1_RX_IRQHandler/25 (alias) TIMER3_IRQHandler/24 (alias) TIMER2_IRQHandler/23 (alias) TIMER1_IRQHandler/22 (alias) GPIO_ODD_IRQHandler/21 (alias) I2C1_IRQHandler/20 (alias) I2C0_IRQHandler/19 (alias) DAC0_IRQHandler/18 (alias) ADC0_IRQHandler/17 (alias) ACMP0_IRQHandler/16 (alias) USB_IRQHandler/15 (alias) USART0_TX_IRQHandler/14 (alias) USART0_RX_IRQHandler/13 (alias) TIMER0_IRQHandler/12 (alias) GPIO_EVEN_IRQHandler/11 (alias) DMA_IRQHandler/10 (alias) SysTick_Handler/9 (alias) PendSV_Handler/8 (alias) SVC_Handler/7 (alias) DebugMon_Handler/6 (alias) UsageFault_Handler/5 (alias) BusFault_Handler/4 (alias) MemManage_Handler/3 (alias) HardFault_Handler/2 (alias) NMI_Handler/1 (alias) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+_main/52 (_main)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public weak section:.text._main (implicit_section)
+  References: 
+  Referring: 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+SystemInit/51 (SystemInit)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public weak section:.text.SystemInit (implicit_section)
+  References: 
+  Referring: 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+Reset_Handler/50 (Reset_Handler)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public weak section:.text.Reset_Handler (implicit_section)
+  Address is taken.
+  References: 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+__Vectors/49 (__Vectors)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.vectors
+  Aux: @00000001
+  References: __StackTop/54 (addr) Reset_Handler/50 (addr) NMI_Handler/1 (addr) HardFault_Handler/2 (addr) MemManage_Handler/3 (addr) BusFault_Handler/4 (addr) UsageFault_Handler/5 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) Default_Handler/53 (addr) SVC_Handler/7 (addr) DebugMon_Handler/6 (addr) Default_Handler/53 (addr) PendSV_Handler/8 (addr) SysTick_Handler/9 (addr) DMA_IRQHandler/10 (addr) GPIO_EVEN_IRQHandler/11 (addr) TIMER0_IRQHandler/12 (addr) USART0_RX_IRQHandler/13 (addr) USART0_TX_IRQHandler/14 (addr) USB_IRQHandler/15 (addr) ACMP0_IRQHandler/16 (addr) ADC0_IRQHandler/17 (addr) DAC0_IRQHandler/18 (addr) I2C0_IRQHandler/19 (addr) I2C1_IRQHandler/20 (addr) GPIO_ODD_IRQHandler/21 (addr) TIMER1_IRQHandler/22 (addr) TIMER2_IRQHandler/23 (addr) TIMER3_IRQHandler/24 (addr) USART1_RX_IRQHandler/25 (addr) USART1_TX_IRQHandler/26 (addr) LESENSE_IRQHandler/27 (addr) USART2_RX_IRQHandler/28 (addr) USART2_TX_IRQHandler/29 (addr) UART0_RX_IRQHandler/30 (addr) UART0_TX_IRQHandler/31 (addr) UART1_RX_IRQHandler/32 (addr) UART1_TX_IRQHandler/33 (addr) LEUART0_IRQHandler/34 (addr) LEUART1_IRQHandler/35 (addr) LETIMER0_IRQHandler/36 (addr) PCNT0_IRQHandler/37 (addr) PCNT1_IRQHandler/38 (addr) PCNT2_IRQHandler/39 (addr) RTC_IRQHandler/40 (addr) BURTC_IRQHandler/41 (addr) CMU_IRQHandler/42 (addr) VCMP_IRQHandler/43 (addr) LCD_IRQHandler/44 (addr) MSC_IRQHandler/45 (addr) AES_IRQHandler/46 (addr) EBI_IRQHandler/47 (addr) EMU_IRQHandler/48 (addr) 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+EMU_IRQHandler/48 (EMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+EBI_IRQHandler/47 (EBI_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+AES_IRQHandler/46 (AES_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+MSC_IRQHandler/45 (MSC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+LCD_IRQHandler/44 (LCD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+VCMP_IRQHandler/43 (VCMP_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+CMU_IRQHandler/42 (CMU_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+BURTC_IRQHandler/41 (BURTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+RTC_IRQHandler/40 (RTC_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT2_IRQHandler/39 (PCNT2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT1_IRQHandler/38 (PCNT1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+PCNT0_IRQHandler/37 (PCNT0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+LETIMER0_IRQHandler/36 (LETIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART1_IRQHandler/35 (LEUART1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+LEUART0_IRQHandler/34 (LEUART0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_TX_IRQHandler/33 (UART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+UART1_RX_IRQHandler/32 (UART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_TX_IRQHandler/31 (UART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+UART0_RX_IRQHandler/30 (UART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_TX_IRQHandler/29 (USART2_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART2_RX_IRQHandler/28 (USART2_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+LESENSE_IRQHandler/27 (LESENSE_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_TX_IRQHandler/26 (USART1_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART1_RX_IRQHandler/25 (USART1_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER3_IRQHandler/24 (TIMER3_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER2_IRQHandler/23 (TIMER2_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER1_IRQHandler/22 (TIMER1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_ODD_IRQHandler/21 (GPIO_ODD_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+I2C1_IRQHandler/20 (I2C1_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+I2C0_IRQHandler/19 (I2C0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+DAC0_IRQHandler/18 (DAC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+ADC0_IRQHandler/17 (ADC0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+ACMP0_IRQHandler/16 (ACMP0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USB_IRQHandler/15 (USB_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_TX_IRQHandler/14 (USART0_TX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+USART0_RX_IRQHandler/13 (USART0_RX_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+TIMER0_IRQHandler/12 (TIMER0_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+GPIO_EVEN_IRQHandler/11 (GPIO_EVEN_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+DMA_IRQHandler/10 (DMA_IRQHandler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Handler/9 (SysTick_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+PendSV_Handler/8 (PendSV_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+SVC_Handler/7 (SVC_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+DebugMon_Handler/6 (DebugMon_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+UsageFault_Handler/5 (UsageFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+BusFault_Handler/4 (BusFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+MemManage_Handler/3 (MemManage_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+HardFault_Handler/2 (HardFault_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 
+NMI_Handler/1 (NMI_Handler)
+  Type: function definition analyzed alias
+  Visibility: externally_visible semantic_interposition asm_written public weak section:.text.Default_Handler (implicit_section)
+  Address is taken.
+  References: Default_Handler/53 (alias) 
+  Referring: __Vectors/49 (addr) 
+  Availability: overwritable
+  Function flags:
+  Called by: 
+  Calls: 

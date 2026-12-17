@@ -1,0 +1,8 @@
+touch.c:132:1:Touch_PeriodicProcess	16	static
+touch.c:157:6:Touch_Start	8	static
+touch.c:171:1:Touch_Restart	16	static
+touch.c:191:1:Touch_Init	8	static
+touch.c:303:1:Touch_Read	16	static
+touch.c:336:1:Touch_ReadChannel	24	static
+touch.c:349:1:Touch_GetCenterOfTouch	40	static
+touch.c:379:1:Touch_Interpolate	24	static

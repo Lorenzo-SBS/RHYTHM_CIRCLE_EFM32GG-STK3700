@@ -1,0 +1,118 @@
+Trivially needed symbols: SAIDA_COUNT/2 SAIDA/1
+
+
+Initial Symbol table:
+
+SAIDA_COUNT/2 (SAIDA_COUNT)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @025f3020
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+SAIDA/1 (SAIDA)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0ac7f4c8
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+SAIDA_COUNT/2 (SAIDA_COUNT)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+SAIDA/1 (SAIDA)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+
+
+Initial Symbol table:
+
+SAIDA_COUNT/2 (SAIDA_COUNT)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+SAIDA/1 (SAIDA)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+SAIDA_COUNT/2 (SAIDA_COUNT)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+SAIDA/1 (SAIDA)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized read-only const-value-known
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+SAIDA_COUNT/2 (SAIDA_COUNT)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+SAIDA/1 (SAIDA)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+Trivially needed variables: SAIDA_COUNT/2 SAIDA/1
+Removing variables:
+
+Final Symbol table:
+
+SAIDA_COUNT/2 (SAIDA_COUNT)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.rodata.SAIDA_COUNT (implicit_section)
+  Aux: @00000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+SAIDA/1 (SAIDA)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.rodata.SAIDA (implicit_section)
+  Aux: @0ac7f4c8
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known

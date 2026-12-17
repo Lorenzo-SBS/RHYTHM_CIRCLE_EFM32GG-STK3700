@@ -1,0 +1,9 @@
+../../Gecko_SDK/platform/CMSIS/Core/Include/core_cm3.h:1508:22:__NVIC_EnableIRQ	16	static
+audio.c:43:16:Voice_Next	32	static
+audio.c:78:13:Voice_Start	32	static
+audio.c:99:13:Voice_Stop	32	static
+audio.c:119:6:TIMER3_IRQHandler	24	static
+audio.c:142:6:Audio_Init	16	static
+audio.c:215:6:Audio_PlayMain	16	static
+audio.c:222:6:Audio_PlaySecondary	16	static
+audio.c:229:6:Audio_Stop	8	static

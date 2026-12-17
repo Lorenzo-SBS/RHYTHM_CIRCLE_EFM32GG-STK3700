@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/embarcados/EFM32GG-STK3700-GCC/33-Using-the-Slider-Control/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,2531 @@
+Trivially needed symbols: _write/106 _wait/105 _unlink/104 _times/103 _stat/102 _sbrk/101 _read/100 _open/99 _lseek/98 _link/97 _kill/96 _isatty/95 _getpid/94 _fstat/93 _fork/92 _execve/91 environ/90 __env/89 _close/88 _exit/87 _main/86 tty_read_lb/85 tty_read_un/84 tty_write/83 ttyconfig/82
+Trivially needed symbols: heap_end/112
+
+
+Initial Symbol table:
+
+abort/115 (abort)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: _sbrk/101 
+  Calls: 
+__HeapLimit/114 (__HeapLimit)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _sbrk/101 (addr) 
+  Availability: not-ready
+  Varpool flags:
+_end/113 (_end)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _sbrk/101 (addr) 
+  Availability: not-ready
+  Varpool flags:
+heap_end/112 (heap_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b60b5e8
+  References: 
+  Referring: _sbrk/101 (read) _sbrk/101 (write) _sbrk/101 (read) _sbrk/101 (read) _sbrk/101 (read) _sbrk/101 (write) 
+  Availability: not-ready
+  Varpool flags:
+errno/111 (errno)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _execve/91 (write) _fork/92 (write) _kill/96 (write) _link/97 (write) _unlink/104 (write) _wait/105 (write) 
+  Availability: not-ready
+  Varpool flags:
+UART_Init/110 (UART_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialInit/77 
+  Calls: 
+UART_Flush/109 (UART_Flush)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialFlush/81 
+  Calls: 
+UART_GetChar/108 (UART_GetChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialRead/79 
+  Calls: 
+UART_SendChar/107 (UART_SendChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialWrite/78 
+  Calls: 
+_write/106 (_write)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @025f3020
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: _sbrk/101 
+  Calls: tty_write/83 
+_wait/105 (_wait)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b60bdc8
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_unlink/104 (_unlink)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b60bbd0
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_times/103 (_times)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b60b9d8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_stat/102 (_stat)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b60b7e0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_sbrk/101 (_sbrk)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b60b5e8
+  References: heap_end/112 (read) heap_end/112 (write) _end/113 (addr) heap_end/112 (read) heap_end/112 (read) __HeapLimit/114 (addr) heap_end/112 (read) heap_end/112 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: abort/115 _write/106 
+_read/100 (_read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b60b3f0
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: tty_read_lb/85 tty_read_un/84 
+_open/99 (_open)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b60b1f8
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_lseek/98 (_lseek)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b60b000
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_link/97 (_link)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b606bd0
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_kill/96 (_kill)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b6067e0
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_isatty/95 (_isatty)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b6063f0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_getpid/94 (_getpid)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b606f18
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_fstat/93 (_fstat)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b606d20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_fork/92 (_fork)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b606b28
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_execve/91 (_execve)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b606930
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+environ/90 (environ)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b606738
+  References: __env/89 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+__env/89 (__env)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0accf5e8
+  References: 
+  Referring: environ/90 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+_close/88 (_close)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0accf5a0
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_exit/87 (_exit)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b606540
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_main/86 (_main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b606348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SerialInit/77 
+tty_read_lb/85 (tty_read_lb)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b606150
+  References: ttyconfig/82 (read) ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _read/100 
+  Calls: SerialWrite/78 SerialWrite/78 SerialRead/79 SerialWrite/78 SerialWrite/78 SerialWrite/78 SerialWrite/78 SerialFlush/81 
+tty_read_un/84 (tty_read_un)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b5fff18
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _read/100 
+  Calls: SerialWrite/78 SerialRead/79 
+tty_write/83 (tty_write)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  Aux: @0b5ffd20
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _write/106 
+  Calls: SerialWrite/78 SerialWrite/78 
+ttyconfig/82 (ttyconfig)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  Aux: @0b5ffb28
+  References: 
+  Referring: tty_write/83 (read) tty_read_un/84 (read) tty_read_lb/85 (read) tty_read_lb/85 (read) _read/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+SerialFlush/81 (SerialFlush)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0b606150
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 
+  Calls: UART_Flush/109 
+SerialStatus/80 (SerialStatus)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SerialRead/79 (SerialRead)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0b5fff18
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 tty_read_un/84 
+  Calls: UART_GetChar/108 
+SerialWrite/78 (SerialWrite)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0b5ffd20
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_un/84 tty_write/83 tty_write/83 
+  Calls: UART_SendChar/107 
+SerialInit/77 (SerialInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  Aux: @0b606348
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: _main/86 
+  Calls: UART_Init/110 
+GetStackPointer/76 (GetStackPointer)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SystemCoreClockUpdate/75 (SystemCoreClockUpdate)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_CheckChar/74 (ITM_CheckChar)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_ReceiveChar/73 (ITM_ReceiveChar)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ITM_SendChar/72 (ITM_SendChar)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SysTick_Config/71 (SysTick_Config)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+SCB_GetFPUType/70 (SCB_GetFPUType)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Load/69 (ARM_MPU_Load)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_OrderedMemcpy/68 (ARM_MPU_OrderedMemcpy)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegionEx/67 (ARM_MPU_SetRegionEx)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_SetRegion/66 (ARM_MPU_SetRegion)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_ClrRegion/65 (ARM_MPU_ClrRegion)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Disable/64 (ARM_MPU_Disable)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+ARM_MPU_Enable/63 (ARM_MPU_Enable)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SystemReset/62 (__NVIC_SystemReset)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetVector/61 (__NVIC_GetVector)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetVector/60 (__NVIC_SetVector)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_DecodePriority/59 (NVIC_DecodePriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+NVIC_EncodePriority/58 (NVIC_EncodePriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriority/57 (__NVIC_GetPriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriority/56 (__NVIC_SetPriority)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetActive/55 (__NVIC_GetActive)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_ClearPendingIRQ/54 (__NVIC_ClearPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPendingIRQ/53 (__NVIC_SetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPendingIRQ/52 (__NVIC_GetPendingIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_DisableIRQ/51 (__NVIC_DisableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetEnableIRQ/50 (__NVIC_GetEnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_EnableIRQ/49 (__NVIC_EnableIRQ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_GetPriorityGrouping/48 (__NVIC_GetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__NVIC_SetPriorityGrouping/47 (__NVIC_SetPriorityGrouping)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FPSCR/46 (__set_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FPSCR/45 (__get_FPSCR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_FAULTMASK/44 (__set_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_FAULTMASK/43 (__get_FAULTMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI_MAX/42 (__set_BASEPRI_MAX)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_BASEPRI/41 (__set_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_BASEPRI/40 (__get_BASEPRI)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_fault_irq/39 (__disable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_fault_irq/38 (__enable_fault_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PRIMASK/37 (__set_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PRIMASK/36 (__get_PRIMASK)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_MSP/35 (__set_MSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_MSP/34 (__get_MSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_PSP/33 (__set_PSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_PSP/32 (__get_PSP)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_xPSR/31 (__get_xPSR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_APSR/30 (__get_APSR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_IPSR/29 (__get_IPSR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__set_CONTROL/28 (__set_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__get_CONTROL/27 (__get_CONTROL)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__disable_irq/26 (__disable_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__enable_irq/25 (__enable_irq)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRT/24 (__STRT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRHT/23 (__STRHT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STRBT/22 (__STRBT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRT/21 (__LDRT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRHT/20 (__LDRHT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDRBT/19 (__LDRBT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RRX/18 (__RRX)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLREX/17 (__CLREX)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXW/16 (__STREXW)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXH/15 (__STREXH)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__STREXB/14 (__STREXB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXW/13 (__LDREXW)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXH/12 (__LDREXH)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__LDREXB/11 (__LDREXB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__CLZ/10 (__CLZ)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__RBIT/9 (__RBIT)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ROR/8 (__ROR)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REVSH/7 (__REVSH)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV16/6 (__REV16)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__REV/5 (__REV)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DMB/4 (__DMB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__DSB/3 (__DSB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__ISB/2 (__ISB)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+__cmsis_start/1 (__cmsis_start)
+  Type: function definition
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags:
+  Called by: 
+  Calls: 
+
+Removing unused symbols: SerialStatus/80 GetStackPointer/76 SystemCoreClockUpdate/75 ITM_CheckChar/74 ITM_ReceiveChar/73 ITM_SendChar/72 SysTick_Config/71 SCB_GetFPUType/70 ARM_MPU_Load/69 ARM_MPU_OrderedMemcpy/68 ARM_MPU_SetRegionEx/67 ARM_MPU_SetRegion/66 ARM_MPU_ClrRegion/65 ARM_MPU_Disable/64 ARM_MPU_Enable/63 __NVIC_SystemReset/62 __NVIC_GetVector/61 __NVIC_SetVector/60 NVIC_DecodePriority/59 NVIC_EncodePriority/58 __NVIC_GetPriority/57 __NVIC_SetPriority/56 __NVIC_GetActive/55 __NVIC_ClearPendingIRQ/54 __NVIC_SetPendingIRQ/53 __NVIC_GetPendingIRQ/52 __NVIC_DisableIRQ/51 __NVIC_GetEnableIRQ/50 __NVIC_EnableIRQ/49 __NVIC_GetPriorityGrouping/48 __NVIC_SetPriorityGrouping/47 __set_FPSCR/46 __get_FPSCR/45 __set_FAULTMASK/44 __get_FAULTMASK/43 __set_BASEPRI_MAX/42 __set_BASEPRI/41 __get_BASEPRI/40 __disable_fault_irq/39 __enable_fault_irq/38 __set_PRIMASK/37 __get_PRIMASK/36 __set_MSP/35 __get_MSP/34 __set_PSP/33 __get_PSP/32 __get_xPSR/31 __get_APSR/30 __get_IPSR/29 __set_CONTROL/28 __get_CONTROL/27 __disable_irq/26 __enable_irq/25 __STRT/24 __STRHT/23 __STRBT/22 __LDRT/21 __LDRHT/20 __LDRBT/19 __RRX/18 __CLREX/17 __STREXW/16 __STREXH/15 __STREXB/14 __LDREXW/13 __LDREXH/12 __LDREXB/11 __CLZ/10 __RBIT/9 __ROR/8 __REVSH/7 __REV16/6 __REV/5 __DMB/4 __DSB/3 __ISB/2 __cmsis_start/1
+
+Reclaimed Symbol table:
+
+abort/115 (abort)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: _sbrk/101 
+  Calls: 
+__HeapLimit/114 (__HeapLimit)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _sbrk/101 (addr) 
+  Availability: not-ready
+  Varpool flags:
+_end/113 (_end)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _sbrk/101 (addr) 
+  Availability: not-ready
+  Varpool flags:
+heap_end/112 (heap_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: _sbrk/101 (read) _sbrk/101 (write) _sbrk/101 (read) _sbrk/101 (read) _sbrk/101 (read) _sbrk/101 (write) 
+  Availability: not-ready
+  Varpool flags:
+errno/111 (errno)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _execve/91 (write) _fork/92 (write) _kill/96 (write) _link/97 (write) _unlink/104 (write) _wait/105 (write) 
+  Availability: not-ready
+  Varpool flags:
+UART_Init/110 (UART_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialInit/77 
+  Calls: 
+UART_Flush/109 (UART_Flush)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialFlush/81 
+  Calls: 
+UART_GetChar/108 (UART_GetChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialRead/79 
+  Calls: 
+UART_SendChar/107 (UART_SendChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialWrite/78 
+  Calls: 
+_write/106 (_write)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: _sbrk/101 
+  Calls: tty_write/83 
+_wait/105 (_wait)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_unlink/104 (_unlink)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_times/103 (_times)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_stat/102 (_stat)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_sbrk/101 (_sbrk)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: heap_end/112 (read) heap_end/112 (write) _end/113 (addr) heap_end/112 (read) heap_end/112 (read) __HeapLimit/114 (addr) heap_end/112 (read) heap_end/112 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: abort/115 _write/106 
+_read/100 (_read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: tty_read_lb/85 tty_read_un/84 
+_open/99 (_open)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_lseek/98 (_lseek)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_link/97 (_link)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_kill/96 (_kill)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_isatty/95 (_isatty)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_getpid/94 (_getpid)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_fstat/93 (_fstat)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_fork/92 (_fork)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_execve/91 (_execve)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+environ/90 (environ)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: __env/89 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+__env/89 (__env)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: environ/90 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+_close/88 (_close)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_exit/87 (_exit)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_main/86 (_main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SerialInit/77 
+tty_read_lb/85 (tty_read_lb)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _read/100 
+  Calls: SerialWrite/78 SerialWrite/78 SerialRead/79 SerialWrite/78 SerialWrite/78 SerialWrite/78 SerialWrite/78 SerialFlush/81 
+tty_read_un/84 (tty_read_un)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _read/100 
+  Calls: SerialWrite/78 SerialRead/79 
+tty_write/83 (tty_write)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _write/106 
+  Calls: SerialWrite/78 SerialWrite/78 
+ttyconfig/82 (ttyconfig)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: tty_write/83 (read) tty_read_un/84 (read) tty_read_lb/85 (read) tty_read_lb/85 (read) _read/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+SerialFlush/81 (SerialFlush)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 
+  Calls: UART_Flush/109 
+SerialRead/79 (SerialRead)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 tty_read_un/84 
+  Calls: UART_GetChar/108 
+SerialWrite/78 (SerialWrite)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_un/84 tty_write/83 tty_write/83 
+  Calls: UART_SendChar/107 
+SerialInit/77 (SerialInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: _main/86 
+  Calls: UART_Init/110 
+
+
+Initial Symbol table:
+
+abort/115 (abort)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: _sbrk/101 
+  Calls: 
+__HeapLimit/114 (__HeapLimit)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _sbrk/101 (addr) 
+  Availability: not-ready
+  Varpool flags:
+_end/113 (_end)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _sbrk/101 (addr) 
+  Availability: not-ready
+  Varpool flags:
+heap_end.0/112 (heap_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: _sbrk/101 (read) _sbrk/101 (write) _sbrk/101 (read) _sbrk/101 (read) _sbrk/101 (read) _sbrk/101 (write) 
+  Availability: not-ready
+  Varpool flags:
+errno/111 (errno)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _execve/91 (write) _fork/92 (write) _kill/96 (write) _link/97 (write) _unlink/104 (write) _wait/105 (write) 
+  Availability: not-ready
+  Varpool flags:
+UART_Init/110 (UART_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialInit/77 
+  Calls: 
+UART_Flush/109 (UART_Flush)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialFlush/81 
+  Calls: 
+UART_GetChar/108 (UART_GetChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialRead/79 
+  Calls: 
+UART_SendChar/107 (UART_SendChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialWrite/78 
+  Calls: 
+_write/106 (_write)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: _sbrk/101 
+  Calls: tty_write/83 
+_wait/105 (_wait)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_unlink/104 (_unlink)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_times/103 (_times)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_stat/102 (_stat)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_sbrk/101 (_sbrk)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: heap_end.0/112 (read) heap_end.0/112 (write) _end/113 (addr) heap_end.0/112 (read) heap_end.0/112 (read) __HeapLimit/114 (addr) heap_end.0/112 (read) heap_end.0/112 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: abort/115 _write/106 
+_read/100 (_read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: tty_read_lb/85 tty_read_un/84 
+_open/99 (_open)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_lseek/98 (_lseek)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_link/97 (_link)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_kill/96 (_kill)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_isatty/95 (_isatty)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_getpid/94 (_getpid)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_fstat/93 (_fstat)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_fork/92 (_fork)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_execve/91 (_execve)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+environ/90 (environ)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: __env/89 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+__env/89 (__env)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: environ/90 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+_close/88 (_close)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_exit/87 (_exit)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_main/86 (_main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SerialInit/77 
+tty_read_lb/85 (tty_read_lb)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _read/100 
+  Calls: SerialWrite/78 SerialWrite/78 SerialRead/79 SerialWrite/78 SerialWrite/78 SerialWrite/78 SerialWrite/78 SerialFlush/81 
+tty_read_un/84 (tty_read_un)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _read/100 
+  Calls: SerialWrite/78 SerialRead/79 
+tty_write/83 (tty_write)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _write/106 
+  Calls: SerialWrite/78 SerialWrite/78 
+ttyconfig/82 (ttyconfig)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: tty_write/83 (read) tty_read_un/84 (read) tty_read_lb/85 (read) tty_read_lb/85 (read) _read/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+SerialFlush/81 (SerialFlush)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 
+  Calls: UART_Flush/109 
+SerialRead/79 (SerialRead)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 tty_read_un/84 
+  Calls: UART_GetChar/108 
+SerialWrite/78 (SerialWrite)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_un/84 tty_write/83 tty_write/83 
+  Calls: UART_SendChar/107 
+SerialInit/77 (SerialInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: _main/86 
+  Calls: UART_Init/110 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+abort/115 (abort)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: _sbrk/101 
+  Calls: 
+__HeapLimit/114 (__HeapLimit)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _sbrk/101 (addr) 
+  Availability: not-ready
+  Varpool flags:
+_end/113 (_end)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _sbrk/101 (addr) 
+  Availability: not-ready
+  Varpool flags:
+heap_end.0/112 (heap_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: _sbrk/101 (read) _sbrk/101 (write) _sbrk/101 (read) _sbrk/101 (read) _sbrk/101 (read) _sbrk/101 (write) 
+  Availability: not-ready
+  Varpool flags:
+errno/111 (errno)
+  Type: variable
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _execve/91 (write) _fork/92 (write) _kill/96 (write) _link/97 (write) _unlink/104 (write) _wait/105 (write) 
+  Availability: not-ready
+  Varpool flags:
+UART_Init/110 (UART_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialInit/77 
+  Calls: 
+UART_Flush/109 (UART_Flush)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialFlush/81 
+  Calls: 
+UART_GetChar/108 (UART_GetChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialRead/79 
+  Calls: 
+UART_SendChar/107 (UART_SendChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Function flags:
+  Called by: SerialWrite/78 
+  Calls: 
+_write/106 (_write)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: _sbrk/101 
+  Calls: tty_write/83 
+_wait/105 (_wait)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_unlink/104 (_unlink)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_times/103 (_times)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_stat/102 (_stat)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_sbrk/101 (_sbrk)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: heap_end.0/112 (read) heap_end.0/112 (write) _end/113 (addr) heap_end.0/112 (read) heap_end.0/112 (read) __HeapLimit/114 (addr) heap_end.0/112 (read) heap_end.0/112 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: abort/115 _write/106 
+_read/100 (_read)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: tty_read_lb/85 tty_read_un/84 
+_open/99 (_open)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_lseek/98 (_lseek)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_link/97 (_link)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_kill/96 (_kill)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_isatty/95 (_isatty)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_getpid/94 (_getpid)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_fstat/93 (_fstat)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_fork/92 (_fork)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_execve/91 (_execve)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+environ/90 (environ)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: __env/89 (addr) 
+  Referring: 
+  Availability: not-ready
+  Varpool flags: initialized
+__env/89 (__env)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: environ/90 (addr) 
+  Availability: not-ready
+  Varpool flags: initialized
+_close/88 (_close)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_exit/87 (_exit)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: 
+_main/86 (_main)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: 
+  Calls: SerialInit/77 
+tty_read_lb/85 (tty_read_lb)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _read/100 
+  Calls: SerialWrite/78 SerialWrite/78 SerialRead/79 SerialWrite/78 SerialWrite/78 SerialWrite/78 SerialWrite/78 SerialFlush/81 
+tty_read_un/84 (tty_read_un)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _read/100 
+  Calls: SerialWrite/78 SerialRead/79 
+tty_write/83 (tty_write)
+  Type: function definition analyzed
+  Visibility: force_output semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Function flags: body
+  Called by: _write/106 
+  Calls: SerialWrite/78 SerialWrite/78 
+ttyconfig/82 (ttyconfig)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder
+  References: 
+  Referring: tty_write/83 (read) tty_read_un/84 (read) tty_read_lb/85 (read) tty_read_lb/85 (read) _read/100 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+SerialFlush/81 (SerialFlush)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 
+  Calls: UART_Flush/109 
+SerialRead/79 (SerialRead)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 tty_read_un/84 
+  Calls: UART_GetChar/108 
+SerialWrite/78 (SerialWrite)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_un/84 tty_write/83 tty_write/83 
+  Calls: UART_SendChar/107 
+SerialInit/77 (SerialInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder
+  References: 
+  Referring: 
+  Function flags: body
+  Called by: _main/86 
+  Calls: UART_Init/110 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+abort/115 (abort)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: _sbrk/101 
+  Calls: 
+__HeapLimit/114 (__HeapLimit)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _sbrk/101 (addr) 
+  Availability: not_available
+  Varpool flags:
+_end/113 (_end)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _sbrk/101 (addr) 
+  Availability: not_available
+  Varpool flags:
+heap_end.0/112 (heap_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: _sbrk/101 (read) _sbrk/101 (write) _sbrk/101 (read) _sbrk/101 (read) _sbrk/101 (read) _sbrk/101 (write) 
+  Availability: available
+  Varpool flags:
+errno/111 (errno)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: _link/97 (write) _unlink/104 (write) _execve/91 (write) _fork/92 (write) _kill/96 (write) _wait/105 (write) 
+  Availability: not_available
+  Varpool flags:
+UART_Init/110 (UART_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: SerialInit/77 
+  Calls: 
+UART_Flush/109 (UART_Flush)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: SerialFlush/81 
+  Calls: 
+UART_GetChar/108 (UART_GetChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: SerialRead/79 
+  Calls: 
+UART_SendChar/107 (UART_SendChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: SerialWrite/78 
+  Calls: 
+_write/106 (_write)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: _sbrk/101 
+  Calls: tty_write/83 
+_wait/105 (_wait)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_unlink/104 (_unlink)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_times/103 (_times)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_stat/102 (_stat)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_sbrk/101 (_sbrk)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: heap_end.0/112 (read) heap_end.0/112 (write) _end/113 (addr) heap_end.0/112 (read) heap_end.0/112 (read) __HeapLimit/114 (addr) heap_end.0/112 (read) heap_end.0/112 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: abort/115 _write/106 
+_read/100 (_read)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: tty_read_lb/85 tty_read_un/84 
+_open/99 (_open)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_lseek/98 (_lseek)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_link/97 (_link)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_kill/96 (_kill)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_isatty/95 (_isatty)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_getpid/94 (_getpid)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_fstat/93 (_fstat)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_fork/92 (_fork)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_execve/91 (_execve)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: errno/111 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+environ/90 (environ)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: __env/89 (addr) 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+__env/89 (__env)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: environ/90 (addr) 
+  Availability: available
+  Varpool flags: initialized
+_close/88 (_close)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_exit/87 (_exit)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: 
+_main/86 (_main)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: 
+  Calls: SerialInit/77 
+tty_read_lb/85 (tty_read_lb)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) ttyconfig/82 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: _read/100 
+  Calls: SerialWrite/78 SerialWrite/78 SerialRead/79 SerialWrite/78 SerialWrite/78 SerialWrite/78 SerialWrite/78 SerialFlush/81 
+tty_read_un/84 (tty_read_un)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: _read/100 
+  Calls: SerialWrite/78 SerialRead/79 
+tty_write/83 (tty_write)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder public
+  References: ttyconfig/82 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body
+  Called by: _write/106 
+  Calls: SerialWrite/78 SerialWrite/78 
+ttyconfig/82 (ttyconfig)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: tty_read_un/84 (read) tty_read_lb/85 (read) tty_write/83 (read) tty_read_lb/85 (read) _read/100 (read) 
+  Availability: available
+  Varpool flags: initialized
+SerialFlush/81 (SerialFlush)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: tty_read_lb/85 
+  Calls: UART_Flush/109 
+SerialRead/79 (SerialRead)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: tty_read_lb/85 tty_read_un/84 
+  Calls: UART_GetChar/108 
+SerialWrite/78 (SerialWrite)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_lb/85 tty_read_un/84 tty_write/83 tty_write/83 
+  Calls: UART_SendChar/107 
+SerialInit/77 (SerialInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local
+  Called by: _main/86 
+  Calls: UART_Init/110 
+Trivially needed variables: heap_end.0/112 environ/90 __env/89 ttyconfig/82
+Removing variables:
+
+Final Symbol table:
+
+abort/115 (abort)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+__HeapLimit/114 (__HeapLimit)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+_end/113 (_end)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+heap_end.0/112 (heap_end)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.bss.heap_end.0 (implicit_section)
+  Aux: @00000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+errno/111 (errno)
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+UART_Init/110 (UART_Init)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+UART_Flush/109 (UART_Flush)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+UART_GetChar/108 (UART_GetChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+UART_SendChar/107 (UART_SendChar)
+  Type: function
+  Visibility: semantic_interposition external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags:
+  Called by: 
+  Calls: 
+_write/106 (_write)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._write (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_wait/105 (_wait)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._wait (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_unlink/104 (_unlink)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._unlink (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_times/103 (_times)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._times (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_stat/102 (_stat)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._stat (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_sbrk/101 (_sbrk)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._sbrk (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_read/100 (_read)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._read (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_open/99 (_open)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._open (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_lseek/98 (_lseek)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._lseek (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_link/97 (_link)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._link (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_kill/96 (_kill)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._kill (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_isatty/95 (_isatty)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._isatty (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_getpid/94 (_getpid)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._getpid (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_fstat/93 (_fstat)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._fstat (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_fork/92 (_fork)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._fork (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_execve/91 (_execve)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._execve (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+environ/90 (environ)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.data.environ (implicit_section)
+  Aux: @0b64b1f8
+  References: __env/89 (addr) 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+__env/89 (__env)
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.bss.__env (implicit_section)
+  Aux: @0accf5e8
+  References: 
+  Referring: environ/90 (addr) 
+  Availability: available
+  Varpool flags: initialized
+_close/88 (_close)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._close (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_exit/87 (_exit)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._exit (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+_main/86 (_main)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text._main (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+tty_read_lb/85 (tty_read_lb)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.tty_read_lb (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+tty_read_un/84 (tty_read_un)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.tty_read_un (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+tty_write/83 (tty_write)
+  Type: function definition analyzed
+  Visibility: force_output externally_visible semantic_interposition no_reorder asm_written public section:.text.tty_write (implicit_section)
+  References: 
+  Referring: 
+  Availability: available
+  Function flags:
+  Called by: 
+  Calls: 
+ttyconfig/82 (ttyconfig)
+  Type: variable definition analyzed
+  Visibility: force_output semantic_interposition no_reorder prevailing_def_ironly asm_written section:.data.ttyconfig (implicit_section)
+  Aux: @0accf5a0
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+SerialFlush/81 (SerialFlush)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.SerialFlush (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+SerialRead/79 (SerialRead)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.SerialRead (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+SerialWrite/78 (SerialWrite)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.SerialWrite (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 
+SerialInit/77 (SerialInit)
+  Type: function definition analyzed
+  Visibility: semantic_interposition no_reorder prevailing_def_ironly asm_written section:.text.SerialInit (implicit_section)
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: local
+  Called by: 
+  Calls: 

@@ -1,0 +1,5 @@
+fifo.c:34:1:fifo_init	24	static
+fifo.c:53:1:fifo_deinit	16	static
+fifo.c:68:1:fifo_clear	16	static
+fifo.c:84:1:fifo_insert	16	static
+fifo.c:104:1:fifo_remove	24	static
