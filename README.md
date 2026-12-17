@@ -7,7 +7,9 @@ Arquivo CMakeList foi uma tentativa, mantive ele no repositório para destacar q
 Outro, é o arquivo gravar.ps1, que nada mais é uma sequência de comandos do powershell o J-Link e gravar o código da placa, como proposto na apostila.
 
 Eu parti da pasta do laboratório 33, que usava o slider control, que no meu ver é o que havia mais periféricos e funções requisitadas no trabalho.
-Os arquivos "saida.c" e "saida2.c" são arquivos que criei usando o arquivo do conversor .wav para .c disponibilizado pelo professor. Os dois sons ficaram com uma taxa de 8KHz, cada um com aproximadamente 1 segundo de duração.
+Os arquivos "saida.c" e "saida2.c" são arquivos que criei usando o arquivo do conversor .wav para .c disponibilizado pelo professor. Os dois sons ficaram com uma taxa de 8KHz, cada um com aproximadamente 1 segundo de duração. Na pasta também estão os arquivos .wav para verificação do sinal. O arquivo .c gerado, se trata de um vetor com valores entre 32767 (2^15-1) até -32767 (-2^15+1).
+
+
 
 
 
