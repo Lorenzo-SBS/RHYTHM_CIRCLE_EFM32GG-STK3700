@@ -9,6 +9,8 @@ Outro, é o arquivo gravar.ps1, que nada mais é uma sequência de comandos do p
 Eu parti da pasta do laboratório 33, que usava o slider control, que no meu ver é o que havia mais periféricos e funções requisitadas no trabalho.
 Os arquivos "saida.c" e "saida2.c" são arquivos que criei usando o arquivo do conversor .wav para .c disponibilizado pelo professor. Os dois sons ficaram com uma taxa de 8KHz, cada um com aproximadamente 1 segundo de duração. Na pasta também estão os arquivos .wav para verificação do sinal. O arquivo .c gerado, se trata de um vetor com valores entre 32767 (2^15-1) até -32767 (-2^15+1).
 
+Lógica da máquina de ritmos está no código main.c, o "struct Rhythm_t" junta o nome e o padrão num pacote só, e a tabela rhythms guarda três deles, que vêm do artigo do Rhythm Circle. Como a tabela é static const, ela não muda durante o programa, e o TRACK_N diz que são 3, um para cada RITMO do menu.
+
 
 
 
