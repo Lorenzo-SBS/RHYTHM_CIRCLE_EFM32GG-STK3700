@@ -11,6 +11,7 @@ Os arquivos "saida.c" e "saida2.c" são arquivos que criei usando o arquivo do c
 
 Lógica da máquina de ritmos está no código main.c, o "struct Rhythm_t" junta o nome e o padrão num pacote só, e a tabela rhythms guarda três deles, que vêm do artigo do Rhythm Circle. Como a tabela é static const, ela não muda durante o programa, e o TRACK_N diz que são 3, um para cada RITMO do menu.
 
+Tentei comentar os códigos o máximo possível, caso tenha alguma observação gostaria que me encaminhasse para que eu possa rever.
 
 
 
